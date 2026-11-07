@@ -27,7 +27,7 @@ Molti telefoni registrano con un frame rate che cambia durante la ripresa. Non �
 
 Se il treppiede vibra (vento, mezzi pesanti) l'immagine si sposta e le linee non restano sui riferimenti a terra. La stabilizzazione allinea ogni fotogramma al primo, senza cambiare i tempi dei fotogrammi.
 
-- «Sì, stabilizza» crea una copia stabilizzata del video, usando FFmpeg (filtro vidstab). Richiede la versione completa di FFmpeg, quella installata con `winget install --id Gyan.FFmpeg -e`.
+- «Sì, stabilizza» crea una copia stabilizzata del video, usando FFmpeg (filtro vidstab). Funziona con l'FFmpeg incluso nello zip.
 - «Usa l'originale» torna al video non stabilizzato.
 - «Salva copia…» salva il video stabilizzato in una cartella a tua scelta.
 - «Libera» elimina i video stabilizzati salvati, tranne quello in uso.

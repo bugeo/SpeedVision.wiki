@@ -42,7 +42,7 @@ docs/                                   sito del progetto (GitHub Pages)
 
 Il workflow `.github/workflows/build.yml` compila ed esegue i test su Windows a ogni invio e a ogni pull request.
 
-Per pubblicare una versione crea un'etichetta `vX.Y.Z` (per esempio da Releases → Draft a new release): il workflow prepara lo zip autonomo per Windows e lo allega alla release. Per creare lo stesso eseguibile in locale usa `scripts\publish.ps1`.
+Per pubblicare una versione crea un'etichetta `vX.Y.Z` (per esempio da Releases → Draft a new release): il workflow esegue `scripts/package-release.ps1`, che prepara lo zip autonomo per Windows (eseguibile con .NET incluso e FFmpeg nella cartella `ffmpeg`, scaricato da una versione fissa e verificato con SHA-256) e lo allega alla release. Per creare lo stesso zip in locale usa `scripts\package-release.ps1` (`scripts\publish.ps1` invece include l'FFmpeg installato sul PC); per cambiare la versione di FFmpeg modifica versione e SHA-256 in testa a `package-release.ps1`.
 
 ## Traduzioni
 

@@ -8,7 +8,7 @@ Trascina il video sul riquadro a destra, oppure premi «Apri video». Conferma l
 
 ## 2. Segna la strada
 
-Scegli quante corsie ha la strada. Trascina i quattro pallini della zona verde sugli angoli della carreggiata e premi «I bordi sono a posto». Se le corsie sono più di una, porta le linee tratteggiate sulle separazioni tra le corsie e premi «Le linee sono a posto».
+Trascina i quattro pallini della zona verde sugli angoli della carreggiata e premi «I bordi sono a posto». Poi scegli quante corsie ha la strada. Se sono più di una, porta le linee tratteggiate sulle separazioni tra le corsie e premi «Le linee sono a posto».
 
 ## 3. Analizza i veicoli
 

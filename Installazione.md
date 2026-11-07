@@ -3,30 +3,30 @@
 ## Cosa serve
 
 - Windows 10 o 11 a 64 bit.
-- **FFmpeg**, gratuito: SpeedVision lo usa per leggere i video e il tempo esatto di ogni fotogramma.
-- **Microsoft Edge WebView2**, solo per la calibrazione con la mappa. In Windows 11 è già presente.
+- Nient'altro da installare: lo zip contiene il programma con .NET e FFmpeg, che serve per leggere i video.
+- Per la sola calibrazione con la mappa serve **Microsoft Edge WebView2**, già presente in Windows 11 e nei Windows 10 aggiornati.
 
 Non serve una scheda grafica: se c'è, il programma prova a usarla per l'analisi automatica, altrimenti usa il processore.
 
 ## Installare SpeedVision
 
-1. Apri la pagina [Releases](https://github.com/bugeo/SpeedVision/releases) e scarica lo zip dell'ultima versione (`SpeedVision-vX.Y.Z-win-x64.zip`).
-2. Estrai lo zip in una cartella a tua scelta, per esempio `Documenti\SpeedVision`.
-3. Avvia `SpeedVision.exe`.
+1. Apri la pagina [Releases](https://github.com/bugeo/SpeedVision/releases) e scarica lo zip dell'ultima versione (`SpeedVision-vX.Y.Z-win-x64.zip`, circa 150 MB).
+2. Clic destro sullo zip, **«Estrai tutto»**, e scegli una cartella, per esempio `Documenti\SpeedVision`. Non avviare il programma da dentro lo zip senza estrarlo: non troverebbe FFmpeg.
+3. Avvia `SpeedVision.exe` dalla cartella estratta.
 
-La versione nello zip è autonoma: non richiede di installare .NET.
+Se Windows mostra «Windows ha protetto il PC», premi «Ulteriori informazioni» e poi «Esegui comunque»: succede ai programmi scaricati da internet che non sono ancora firmati digitalmente.
 
-## Installare FFmpeg
+Nella cartella estratta, accanto a `SpeedVision.exe`, ci sono:
 
-Apri PowerShell o il Terminale e scrivi:
+- `ffmpeg\`: FFmpeg (`ffmpeg.exe` e `ffprobe.exe`), con licenza e provenienza;
+- `Map\`: la pagina della mappa per la calibrazione;
+- `veicoli_riferimento.csv`: l'elenco delle auto per la calibrazione con un veicolo noto.
 
-```
-winget install --id Gyan.FFmpeg -e
-```
+Per aggiornare SpeedVision estrai la nuova versione al posto della vecchia: impostazioni e modelli scaricati restano.
 
-Poi chiudi e riapri SpeedVision. Se FFmpeg manca, il programma lo segnala all'apertura e mostra lo stesso comando, con il pulsante «Copia».
+## Se il programma dice «Serve FFmpeg»
 
-In alternativa puoi copiare `ffmpeg.exe` e `ffprobe.exe` in una cartella `ffmpeg` accanto a `SpeedVision.exe`, oppure indicare dove si trova `ffmpeg.exe` con «Indica dove si trova ffmpeg.exe…».
+Succede solo se manca la cartella `ffmpeg` accanto a `SpeedVision.exe`, per esempio se hai copiato solo l'eseguibile. Estrai di nuovo lo zip completo. In alternativa puoi installare FFmpeg da PowerShell con `winget install --id Gyan.FFmpeg -e`, oppure indicare dove si trova con «Indica dove si trova ffmpeg.exe…».
 
 ## Il modello per il riconoscimento dei veicoli
 

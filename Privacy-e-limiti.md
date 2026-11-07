@@ -11,8 +11,8 @@ Apertura del video, stabilizzazione, riconoscimento dei veicoli, calcoli ed espo
 
 I video di traffico contengono dati personali: targhe, volti, persone a bordo. In Europa sono tutelati dal GDPR.
 
-- Le immagini nella cartella `immagini` sono in chiaro: conservale e condividile con cautela.
-- La cartella `immagini_anonimizzate` e il rapporto PDF mostrano gli stessi fotogrammi con pixellato l'intero riquadro di ogni veicolo tracciato. Per le misure manuali si copre un'area della grandezza di un'auto attorno al punto indicato.
+- Le immagini in chiaro vanno conservate e condivise con cautela.
+- La cartella `immagini` e `rapporto.pdf` sono in chiaro. La cartella `immagini_anonimizzate` e `rapporto_anonimizzato.pdf` mostrano gli stessi fotogrammi con pixellato l'intero riquadro di ogni veicolo tracciato: la forma del veicolo resta riconoscibile, targhe e volti no. Per le misure manuali si copre un'area della grandezza di un'auto attorno al punto indicato.
 - Veicoli non tracciati (per esempio parcheggiati), pedoni e targhe fuori da queste zone restano visibili: **controlla le immagini prima di condividerle**.
 
 Informati anche sulle regole per riprendere la via pubblica nel tuo paese.

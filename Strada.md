@@ -2,26 +2,28 @@
 
 In questo passo indichi dove passano i veicoli. L'analisi considererà solo la strada, ignorando per esempio le auto parcheggiate o i passanti, e saprà in quale corsia passa ogni veicolo.
 
-## Numero di corsie
+Il passo ha tre parti, una dopo l'altra: il riquadro su cui agire è sempre evidenziato in verde.
 
-Rispondi a «Quante corsie ha la strada?» premendo il numero giusto: il pulsante scelto resta verde. Le corsie sono numerate dal basso: la **corsia 1 è la più vicina** alla telecamera.
+## 1. Bordi della strada
 
-## Bordi della strada
-
-Compare una zona verde con quattro pallini agli angoli. Trascinali finché i lati della zona coincidono con i bordi della carreggiata (i cordoli):
+Entrando nel passo compare una zona verde con quattro pallini agli angoli. Trascinali finché i lati della zona coincidono con i bordi della carreggiata (i cordoli):
 
 - il bordo in alto è quello lontano dalla telecamera;
 - il bordo in basso è quello vicino.
 
-La zona è un quadrilatero libero, quindi può seguire la prospettiva. In questo momento si spostano solo i quattro angoli. Quando sono a posto premi «I bordi sono a posto».
+La zona è un quadrilatero libero, quindi può seguire la prospettiva. Quando è a posto premi «I bordi sono a posto».
 
-## Linee tra le corsie
+## 2. Numero di corsie
+
+Rispondi a «Quante corsie ha la strada?» premendo il numero giusto: il pulsante scelto resta verde. Le corsie sono numerate dal basso: la **corsia 1 è la più vicina** alla telecamera.
+
+## 3. Linee tra le corsie
 
 Con più corsie, una linea tratteggiata bianca segna ogni separazione. Portala sulla mezzeria:
 
 - trascina i pallini alle estremità per seguire la prospettiva;
 - trascina il pallino centrale per spostare la linea intera.
 
-In questo passo puoi ancora ritoccare gli angoli della strada. Premi «Le linee sono a posto», poi «Procedi».
+In questa parte puoi ancora ritoccare gli angoli della strada. Premi «Le linee sono a posto», poi «Procedi». Con una sola corsia non ci sono linee da sistemare: dopo la scelta compare subito «Procedi».
 
-«Ricomincia» rimette la zona nella posizione iniziale.
+«Ricomincia» riporta la zona verde nella posizione iniziale e riparte dai bordi.

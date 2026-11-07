@@ -30,7 +30,7 @@ Usa un'auto di lunghezza nota come metro. Serve aver già fatto l'[analisi dei v
 
 Dopo ogni conferma compare un riquadro «Auto corsia 1» (o della corsia lontana) con la lunghezza usata e il pulsante «Modifica».
 
-L'elenco dei modelli è il file `Calibration\veicoli_riferimento.csv` accanto al programma: lo puoi aprire con Excel e aggiungere le auto che mancano (marca, modello, generazione, anni, lunghezza e passo in millimetri, tipo).
+L'elenco dei modelli è il file `veicoli_riferimento.csv` accanto a `SpeedVision.exe`: lo puoi aprire con Excel e aggiungere le auto che mancano (marca, modello, generazione, anni, lunghezza e passo in millimetri, tipo).
 
 L'incertezza della scala, circa ±2–5%, dipende dalla precisione del riquadro del veicolo e dagli allestimenti (paraurti, ganci). Funziona bene con la telecamera perpendicolare alla strada.
 

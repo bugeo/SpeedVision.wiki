@@ -29,7 +29,8 @@ Viene creata una cartella `<nome del video>_misure_<data e ora>` con:
 | File | Contenuto |
 |---|---|
 | `passaggi.csv` | un passaggio per riga: Id, verso, corsia (con più corsie), orario di ingresso e di uscita, tempo impiegato, velocità |
-| `rapporto.pdf` | riepilogo con statistiche e grafico, poi una pagina per veicolo con i dati e le immagini pixellate |
+| `rapporto.pdf` | riepilogo con statistiche e grafico, poi una pagina per veicolo con i dati e le immagini in chiaro |
+| `rapporto_anonimizzato.pdf` | lo stesso rapporto con i veicoli pixellati, da usare per condividere |
 | `immagini/` | fotogramma di ingresso e di uscita di ogni veicolo, a piena risoluzione, con linee e orario sovrimpresso |
 | `immagini_anonimizzate/` | le stesse immagini con i veicoli pixellati |
 | `calibrazione.tsacal.json` | la calibrazione usata, riutilizzabile |
@@ -37,9 +38,11 @@ Viene creata una cartella `<nome del video>_misure_<data e ora>` con:
 
 Nomi di file e cartelle, intestazioni del CSV e testi del PDF seguono la lingua dell'interfaccia. Il CSV usa separatore e decimali della lingua: in italiano `;` e la virgola, così si apre direttamente in Excel.
 
-### Il rapporto PDF
+### I rapporti PDF
 
 - **Prima pagina**: logo, video, data di esportazione, inizio della registrazione, distanza tra le linee, metodo di calibrazione, filtro, numero di passaggi, media, minima, massima e grafico.
-- **Una pagina per veicolo**: velocità, verso, corsia, orari, tempo impiegato, incertezza, tipo di rilevamento e le immagini di ingresso e di uscita con i veicoli pixellati.
+- **Una pagina per veicolo**: velocità, verso, corsia, orari, tempo impiegato, incertezza, tipo di rilevamento e le immagini di ingresso e di uscita.
+
+I rapporti sono due, identici tranne le immagini: `rapporto.pdf` le ha in chiaro, `rapporto_anonimizzato.pdf` con i veicoli pixellati. Per condividere usa quello anonimizzato.
 
 «Apri la cartella esportata» apre la cartella in Esplora file.

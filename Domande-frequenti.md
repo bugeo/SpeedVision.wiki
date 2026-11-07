@@ -2,21 +2,15 @@
 
 ## All'avvio compare «You must install .NET Desktop Runtime»
 
-Se usi la versione scaricata da [Releases](https://github.com/bugeo/SpeedVision/releases) non dovrebbe succedere, perché include già .NET. Se hai compilato tu il programma, di solito la compilazione si è interrotta a metà perché SpeedVision era aperto: chiudi tutte le finestre di SpeedVision (controlla anche in Gestione attività) e ricompila.
+Con la versione scaricata da [Releases](https://github.com/bugeo/SpeedVision/releases) non succede, perché include già .NET. Se hai compilato tu il programma, di solito la compilazione si è interrotta a metà perché SpeedVision era aperto: chiudi tutte le finestre di SpeedVision (controlla anche in Gestione attività) e ricompila.
 
 ## «Serve FFmpeg per leggere i video»
 
-FFmpeg non è installato o il programma non lo trova. Installalo con:
-
-```
-winget install --id Gyan.FFmpeg -e
-```
-
-poi premi «Riprova». In alternativa usa «Indica dove si trova ffmpeg.exe…». Vedi [Installazione](Installazione#installare-ffmpeg).
+Il programma non trova la cartella `ffmpeg` accanto a `SpeedVision.exe`: di solito perché è stato avviato da dentro lo zip senza estrarlo, o è stato copiato solo l'eseguibile. Estrai lo zip completo con «Estrai tutto» e avvia `SpeedVision.exe` dalla cartella estratta. Vedi [Installazione](Installazione#se-il-programma-dice-serve-ffmpeg).
 
 ## La stabilizzazione non è disponibile
 
-L'FFmpeg installato non include il filtro vidstab o il codificatore H.264. Installa la versione completa con il comando qui sopra.
+Il programma sta usando un altro FFmpeg, installato sul PC, che non include il filtro vidstab o il codificatore H.264. Con la versione dello zip non succede. Se usi un FFmpeg tuo, installa la versione completa con `winget install --id Gyan.FFmpeg -e`.
 
 ## Il messaggio dell'analisi dice «CPU (la scheda grafica dava risultati non validi)»
 
@@ -44,7 +38,7 @@ La calibrazione con la mappa richiede Microsoft Edge WebView2 (già presente in 
 
 ## Il mio modello di auto non è nell'elenco
 
-Scrivi la lunghezza dell'auto in metri e premi «Usa questa lunghezza». Puoi anche aggiungerla al file `Calibration\veicoli_riferimento.csv` accanto al programma, e proporla a tutti con una [segnalazione](https://github.com/bugeo/SpeedVision/issues).
+Scrivi la lunghezza dell'auto in metri e premi «Usa questa lunghezza». Puoi anche aggiungerla al file `veicoli_riferimento.csv` accanto a `SpeedVision.exe`, e proporla a tutti con una [segnalazione](https://github.com/bugeo/SpeedVision/issues).
 
 ## Funziona su Mac o Linux?
 
