@@ -24,7 +24,16 @@ Le distanze in pixel servono solo a interpolare nel tempo: la scala in metri vie
 
 ## Il punto di riferimento del veicolo
 
-Nell'analisi automatica il punto è uno **spigolo in basso del riquadro**, quello sul davanti del veicolo: il destro per chi va da sinistra a destra, il sinistro per chi va da destra a sinistra. È lo spigolo che taglia per primo le linee, e si usa lo stesso per l'ingresso e per l'uscita.
+Nell'analisi automatica il punto preferito è quello in cui la **ruota anteriore tocca l'asfalto**.
+
+- Sta sul piano della strada, come le linee A e B: non c'è errore di parallasse.
+- È sempre lo stesso punto del veicolo. Lo spigolo del riquadro invece è il paraurti, sollevato da terra, e il bordo del riquadro cambia mentre il veicolo passa: prima si vede il muso, poi la fiancata. Nelle prove su video reali questo spostava la velocità di alcuni punti percentuali.
+
+SpeedVision cerca le ruote nella parte bassa del riquadro di ogni veicolo: un disco con lo pneumatico scuro e il cerchio più chiaro, che tocca il fondo del riquadro. Il centro è trovato con precisione inferiore al pixel anche quando la ruota è mossa. La ruota anteriore si usa solo se è trovata nella maggior parte dei fotogrammi e sempre alla stessa distanza dal muso; le «ruote» fuori posto (ombre, ruote coperte) vengono scartate.
+
+Quando la ruota non è affidabile (veicolo lontano o coperto da un altro, buio, ripresa di fronte), il punto è lo **spigolo in basso del riquadro** sul davanti del veicolo: il destro per chi va da sinistra a destra, il sinistro per chi va da destra a sinistra.
+
+Nei risultati, nel PDF e in `info.txt` è indicato per ogni passaggio quale punto è stato usato («ruota anteriore» o «spigolo del riquadro»). Il punto è lo stesso per l'ingresso e per l'uscita.
 
 Nella misura manuale il punto lo scegli tu: conta che sia sempre lo stesso.
 

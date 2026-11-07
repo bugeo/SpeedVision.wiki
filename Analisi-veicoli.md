@@ -6,6 +6,7 @@ Premi «Analizza tutto»: il programma trova i veicoli in ogni fotogramma e li s
 
 - Il riconoscimento usa i modelli **YOLOX** (Megvii) con ONNX Runtime, sul tuo PC.
 - Un tracker (ByteTrack) collega i riquadri dello stesso veicolo da un fotogramma all'altro.
+- In ogni riquadro il programma cerca le ruote: il punto in cui la ruota anteriore tocca l'asfalto è il riferimento più preciso per la misura (vedi [Come si calcola la velocità](Come-si-calcola-la-velocita#il-punto-di-riferimento-del-veicolo)).
 - Vengono scartate le tracce troppo brevi, quelle fuori dalla strada e i riquadri tagliati dal bordo dell'immagine.
 
 ## Modello

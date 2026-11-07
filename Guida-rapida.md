@@ -4,7 +4,7 @@ Questa è la strada più breve per misurare le velocità in un video. Ogni passo
 
 ## 1. Apri il video
 
-Trascina il video sul riquadro a destra, oppure premi «Apri video». Conferma l'orario di inizio della registrazione (serve per gli orari reali nelle esportazioni) o prosegui senza data. Premi «Procedi».
+Trascina il video sul riquadro a destra, oppure premi «Apri video». Conferma l'orario di inizio della registrazione (serve per gli orari reali nelle esportazioni) o prosegui senza data: il programma passa da solo al passo successivo.
 
 ## 2. Segna la strada
 
@@ -23,9 +23,9 @@ Premi «Analizza tutto». Al primo uso il programma scarica il modello. Alla fin
 
 Se non puoi misurare sul posto, vedi gli altri tre metodi in [Calibrazione](Calibrazione).
 
-## 5. Controlla
+## 5. Controlla (se serve)
 
-Nel passo «Misura manuale» puoi correggere un passaggio sbagliato o misurare un veicolo che il modello non ha visto.
+Nei risultati, «Modifica» su un passaggio apre la [misura manuale](Misura-manuale): lì puoi correggerlo o misurare a mano un veicolo che il modello non ha visto.
 
 ## 6. Esporta
 

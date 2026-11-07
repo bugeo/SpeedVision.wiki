@@ -6,7 +6,7 @@ Qui indichi tu la posizione del veicolo, fotogramma per fotogramma. Serve per:
 - correggere un passaggio sbagliato;
 - misurare un veicolo che il modello non ha riconosciuto.
 
-I calcoli sono gli stessi dell'analisi automatica.
+I calcoli sono gli stessi dell'analisi automatica. Si apre dai [risultati](Risultati-ed-esportazione), con «Modifica» su un passaggio.
 
 ## Come misurare
 

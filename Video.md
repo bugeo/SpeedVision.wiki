@@ -8,6 +8,8 @@ Trascina il file sul riquadro a destra, oppure premi «Apri video» o «Scegli u
 
 Sopra il video compaiono risoluzione, fotogrammi al secondo, durata, dimensione e codifica.
 
+Non hai un video tuo? «Scarica video di esempio», accanto ad «Apri video», apre nel browser la [cartella dei video di prova](https://github.com/bugeo/SpeedVision/tree/main/samples): scaricane uno e aprilo.
+
 ### Frame rate variabile
 
 Molti telefoni registrano con un frame rate che cambia durante la ripresa. Non è un problema: SpeedVision legge il tempo reale di ciascun fotogramma dal file, invece di calcolarlo dal numero del fotogramma.
@@ -39,6 +41,8 @@ Una copia già stabilizzata dello stesso video viene riusata subito. Ai bordi, l
 Serve per avere gli orari reali (per esempio 08:30:12) nel CSV, nel PDF e nelle immagini. SpeedVision prova a leggerlo dai metadati del video:
 
 - i video dei telefoni di solito lo contengono; alcuni salvano l'ora di **fine** registrazione, quindi verificalo;
-- se manca, puoi scriverlo a mano nel formato `gg/mm/aaaa hh:mm:ss`.
+- se manca, scrivilo a mano: la casella ha già la forma `__/__/____ __:__:__`, basta scrivere le cifre di giorno, mese, anno, ore, minuti e secondi, e il cursore salta da solo le barre e i due punti.
 
-Premi «Conferma la data», oppure «Prosegui senza data»: in quel caso gli orari sono il tempo dall'inizio del video.
+Premi «Conferma la data», oppure «Prosegui senza data» (gli orari saranno il tempo dall'inizio del video): il programma passa subito al passo [Strada](Strada).
+
+Per cambiare la data più tardi torna al passo Video: correggi le cifre e premi di nuovo «Conferma la data» (o «Prosegui senza data» per toglierla). Il riquadro si riaccende in verde finché la modifica non è salvata.

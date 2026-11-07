@@ -4,11 +4,14 @@
 
 Dall'alto in basso trovi:
 
-1. **Filtro**: per velocità («Velocità superiore a»), tipo di veicolo (auto, moto, autobus, camion, misure manuali), verso di marcia e corsia. Statistiche, grafico ed esportazione comprendono solo i passaggi mostrati.
-2. **Media, minima e massima** dei passaggi mostrati.
-3. **Grafico** con il numero di passaggi per fasce di 5 km/h, da 0 a 100 km/h. Una colonna «100+» compare solo se serve.
-4. Il pulsante di **esportazione**.
-5. L'**elenco** di tutti i passaggi.
+1. **Filtro**, chiuso all'inizio: si apre con un clic. Filtra per velocità («Velocità superiore a»), tipo di veicolo (auto, moto, autobus, camion, misure manuali), verso di marcia e corsia. Quando nasconde qualcosa il titolo diventa «Filtro (attivo)». Statistiche, grafico ed esportazione comprendono solo i passaggi mostrati.
+2. **Limite di velocità**, 50 km/h se non lo cambi (il programma ricorda l'ultimo valore).
+3. **Media, minima e massima** dei passaggi mostrati, e **Multe**: quanti veicoli hanno superato il limite. Il numero è rosso se ce n'è almeno uno.
+4. **Grafico** con il numero di passaggi per fasce di 5 km/h, da 0 a 100 km/h; le fasce sopra il limite sono **rosse**. Una colonna «100+» compare solo se serve.
+5. Il pulsante di **esportazione**.
+6. L'**elenco** di tutti i passaggi; quelli oltre il limite hanno il **bordo rosso**.
+
+«Multe» conta i veicoli oltre il limite, ma le misure di SpeedVision non sono omologate e non possono essere usate per sanzioni (vedi [Privacy e limiti](Privacy-e-limiti)).
 
 Selezionando un passaggio compaiono i suoi pulsanti:
 

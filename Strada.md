@@ -24,6 +24,6 @@ Con più corsie, una linea tratteggiata bianca segna ogni separazione. Portala s
 - trascina i pallini alle estremità per seguire la prospettiva;
 - trascina il pallino centrale per spostare la linea intera.
 
-In questa parte puoi ancora ritoccare gli angoli della strada. Premi «Le linee sono a posto», poi «Procedi». Con una sola corsia non ci sono linee da sistemare: dopo la scelta compare subito «Procedi».
+In questa parte puoi ancora ritoccare gli angoli della strada. Premi «Le linee sono a posto»: il programma passa da solo all'[analisi dei veicoli](Analisi-veicoli). Con una sola corsia non ci sono linee da sistemare: ci passa subito dopo la scelta del numero di corsie.
 
 «Ricomincia» riporta la zona verde nella posizione iniziale e riparte dai bordi.

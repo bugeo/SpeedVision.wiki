@@ -1,5 +1,6 @@
 **[SpeedVision](Home)**
 
+- [Novità](Novita)
 - [Installazione](Installazione)
 - [Guida rapida](Guida-rapida)
 - [Consigli per la ripresa](Consigli-per-la-ripresa)
@@ -10,8 +11,8 @@
 2. [Strada](Strada)
 3. [Analisi veicoli](Analisi-veicoli)
 4. [Calibrazione](Calibrazione)
-5. [Misura manuale](Misura-manuale)
-6. [Risultati ed esportazione](Risultati-ed-esportazione)
+5. [Risultati ed esportazione](Risultati-ed-esportazione)
+   - [Misura manuale](Misura-manuale)
 
 **Approfondimenti**
 
