@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](How-speed-is-calculated-EN) · [Deutsch](Geschwindigkeitsberechnung-DE) · [Español](Calculo-de-la-velocidad-ES) · [Français](Calcul-de-la-vitesse-FR)
+
 # Come si calcola la velocità
 
 ## Il principio

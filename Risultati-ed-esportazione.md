@@ -1,15 +1,17 @@
+🌐 **Italiano** · [English](Results-and-export-EN) · [Deutsch](Ergebnisse-und-Export-DE) · [Español](Resultados-y-exportacion-ES) · [Français](Resultats-et-export-FR)
+
 # Risultati ed esportazione
 
 ## La pagina dei risultati
 
 Dall'alto in basso trovi:
 
-1. **Filtro**, chiuso all'inizio: si apre con un clic. Filtra per velocità («Velocità superiore a»), tipo di veicolo (auto, moto, autobus, camion, misure manuali), verso di marcia e corsia. Quando nasconde qualcosa il titolo diventa «Filtro (attivo)». Statistiche, grafico ed esportazione comprendono solo i passaggi mostrati.
+1. **Filtro**, chiuso all'inizio: si apre con un clic. Filtra per velocità («Velocità superiore a»), tipo di veicolo (auto, moto, autobus, camion, misure manuali), verso di marcia, corsia e punto di misura («Ruota anteriore» o «Spigolo del riquadro», solo per le misure automatiche). Quando nasconde qualcosa il titolo diventa «Filtro (attivo)». Statistiche, grafico ed esportazione comprendono solo i passaggi mostrati.
 2. **Limite di velocità**, 50 km/h se non lo cambi (il programma ricorda l'ultimo valore).
 3. **Media, minima e massima** dei passaggi mostrati, e **Multe**: quanti veicoli hanno superato il limite. Il numero è rosso se ce n'è almeno uno.
 4. **Grafico** con il numero di passaggi per fasce di 5 km/h, da 0 a 100 km/h; le fasce sopra il limite sono **rosse**. Una colonna «100+» compare solo se serve.
 5. Il pulsante di **esportazione**.
-6. L'**elenco** di tutti i passaggi; quelli oltre il limite hanno il **bordo rosso**.
+6. L'**elenco** di tutti i passaggi; quelli oltre il limite hanno il **bordo rosso**, quelli misurati sulla ruota anteriore hanno l'**icona di una ruota** accanto al numero. Le frecce sopra l'elenco lo ordinano dal primo all'ultimo passaggio (all'inizio), dall'ultimo al primo, per velocità crescente o decrescente.
 
 «Multe» conta i veicoli oltre il limite, ma le misure di SpeedVision non sono omologate e non possono essere usate per sanzioni (vedi [Privacy e limiti](Privacy-e-limiti)).
 

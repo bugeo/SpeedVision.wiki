@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](FAQ-EN) · [Deutsch](Haeufige-Fragen-DE) · [Español](Preguntas-frecuentes-ES) · [Français](Questions-frequentes-FR)
+
 # Domande frequenti
 
 ## All'avvio compare «You must install .NET Desktop Runtime»
@@ -46,7 +48,7 @@ No, SpeedVision è un programma per Windows.
 
 ## Dove trovo il registro degli errori?
 
-Premi «Registro» in alto a destra, oppure apri:
+Premi «Impostazioni» in alto a destra e poi «Apri il registro», oppure apri:
 
 ```
 %LocalAppData%\TrafficSpeedAnalyzer\logs\app.log

@@ -20,3 +20,5 @@
 - [Privacy e limiti](Privacy-e-limiti)
 - [Domande frequenti](Domande-frequenti)
 - [Sviluppo](Sviluppo)
+
+🌐 **Italiano** · [English](Home-EN) · [Deutsch](Home-DE) · [Español](Home-ES) · [Français](Home-FR)

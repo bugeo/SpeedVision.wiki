@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Vehicle-analysis-EN) · [Deutsch](Fahrzeuganalyse-DE) · [Español](Analisis-de-vehiculos-ES) · [Français](Analyse-des-vehicules-FR)
+
 # Analisi veicoli
 
 Premi «Analizza tutto»: il programma trova i veicoli in ogni fotogramma e li segue lungo il video. Le velocità non si calcolano ancora: servono le linee A e B, che metterai nella [Calibrazione](Calibrazione).

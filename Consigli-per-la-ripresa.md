@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Filming-tips-EN) · [Deutsch](Tipps-fuer-die-Aufnahme-DE) · [Español](Consejos-de-grabacion-ES) · [Français](Conseils-de-tournage-FR)
+
 # Consigli per la ripresa
 
 La qualità della misura si decide in gran parte quando giri il video.

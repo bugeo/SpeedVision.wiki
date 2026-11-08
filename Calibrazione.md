@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Calibration-EN) · [Deutsch](Kalibrierung-DE) · [Español](Calibracion-ES) · [Français](Etalonnage-FR)
+
 # Calibrazione
 
 La calibrazione dice al programma **dove** misurare (le linee A e B) e **quanto** sono distanti (in metri). È il dato da cui dipende la precisione di ogni velocità: un errore del 5% sulla distanza diventa un errore del 5% su tutte le velocità.
@@ -7,9 +9,10 @@ Scegli il metodo in «Come calibrare». Il riquadro verde indica sempre il pross
 | Metodo | Serve | Precisione |
 |---|---|---|
 | Due riferimenti misurati sul campo | andare sul posto con un metro | la migliore |
-| Un'auto che riconosco | un'auto di modello noto ripresa per intero | buona, circa ±2–5% |
 | Due riferimenti a terra e punto di fuga | due segni a terra di distanza nota, prospettiva marcata | buona |
-| Due riferimenti trovati sulla mappa | due punti ritrovabili sulla vista satellitare | dipende dalla mappa e dallo zoom |
+| Un'auto che riconosco | un'auto di modello noto ripresa per intero | buona, circa ±2–5% |
+
+La distanza tra le linee si può anche rilevare sulla mappa, senza andare sul posto: vedi [Distanza rilevata sulla mappa](#distanza-rilevata-sulla-mappa).
 
 ## Con due riferimenti misurati sul campo
 
@@ -19,6 +22,17 @@ Scegli il metodo in «Come calibrare». Il riquadro verde indica sempre il pross
 4. Scrivi la distanza in metri.
 
 Trascina gli estremi o la linea intera per correggerla. Con la rotellina ingrandisci, con il tasto destro sposti la vista. «Scambia A e B» inverte le linee; «Ricomincia» le cancella.
+
+## Con due riferimenti a terra e punto di fuga
+
+Per le riprese in prospettiva, quando la strada si allontana dalla telecamera.
+
+1. Clicca sul video il **riferimento A**: un segno a terra vicino alla strada.
+2. Clicca il **riferimento B**: un altro segno a terra lungo la strada, di cui hai misurato la distanza da A.
+3. Muovi il mouse per scegliere il **punto di fuga**: le due rette tratteggiate che partono dai riferimenti devono seguire le linee trasversali della strada (strisce pedonali, giunti, bordi dei marciapiedi). Le linee guida bianche aiutano a controllare la prospettiva. Clicca. Il punto può stare anche sopra l'immagine.
+4. Scrivi la distanza misurata tra A e B.
+
+«Rimetti i punti» ricomincia da capo.
 
 ## Con un'auto che riconosco
 
@@ -34,28 +48,16 @@ L'elenco dei modelli è il file `veicoli_riferimento.csv` accanto a `SpeedVision
 
 L'incertezza della scala, circa ±2–5%, dipende dalla precisione del riquadro del veicolo e dagli allestimenti (paraurti, ganci). Funziona bene con la telecamera perpendicolare alla strada.
 
-## Con due riferimenti a terra e punto di fuga
+## Distanza rilevata sulla mappa
 
-Per le riprese in prospettiva, quando la strada si allontana dalla telecamera.
+Se non puoi misurare sul posto ma il luogo si riconosce dall'alto, nel riquadro «Distanza tra le linee» premi «Rileva su mappa». Funziona con i primi due metodi, dopo aver disegnato le linee A e B.
 
-1. Clicca sul video il **riferimento A**: un segno a terra vicino alla strada.
-2. Clicca il **riferimento B**: un altro segno a terra lungo la strada, di cui hai misurato la distanza da A.
-3. Muovi il mouse per scegliere il **punto di fuga**: le due rette tratteggiate che partono dai riferimenti devono seguire le linee trasversali della strada (strisce pedonali, giunti, bordi dei marciapiedi). Le linee guida bianche aiutano a controllare la prospettiva. Clicca. Il punto può stare anche sopra l'immagine.
-4. Scrivi la distanza misurata tra A e B.
+1. La mappa si apre sulla posizione registrata nel video; altrimenti cerca la via o il luogo.
+2. Ingrandisci finché vedi i dettagli della strada. Con «Satellite» vedi strisce, tombini e cordoli.
+3. Clicca dove la linea A incontra il bordo della strada, poi dove la linea B incontra **lo stesso** bordo. Puoi trascinare i punti per correggerli.
+4. Premi «Usa questa distanza»: la distanza compare nella casella, dove puoi ancora correggerla.
 
-«Rimetti i punti» ricomincia da capo.
-
-## Con due riferimenti trovati sulla mappa
-
-Quando non puoi andare sul posto ma il luogo è riconoscibile dall'alto.
-
-1. Disegna le linee A e B sul video.
-2. Premi «Apri la mappa». Se il video contiene la posizione GPS, la mappa si apre lì; altrimenti cerca la via o il luogo.
-3. Ingrandisci finché vedi i dettagli della strada. Con «Satellite» vedi strisce, tombini e cordoli.
-4. Clicca dove la linea A incontra il bordo della strada, poi dove la linea B incontra **lo stesso** bordo. Puoi trascinare i punti per correggerli.
-5. Premi «Usa questa distanza».
-
-La finestra indica la precisione dei clic al livello di ingrandimento attuale: ingrandisci di più per una misura più precisa. La mappa e la ricerca usano internet (OpenStreetMap, immagini Esri); il video resta sul PC. Serve Microsoft Edge WebView2.
+La finestra indica la precisione dei clic al livello di ingrandimento attuale: ingrandisci di più per una misura più precisa. Se sposti le linee dopo la misura, il programma ti chiede di rimisurare. La mappa e la ricerca usano internet (OpenStreetMap, immagini Esri); il video resta sul PC. Serve Microsoft Edge WebView2.
 
 ## Salvare e riusare una calibrazione
 

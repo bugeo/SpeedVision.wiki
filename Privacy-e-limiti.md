@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Privacy-and-limits-EN) · [Deutsch](Datenschutz-und-Grenzen-DE) · [Español](Privacidad-y-limites-ES) · [Français](Confidentialite-et-limites-FR)
+
 # Privacy e limiti
 
 ## I tuoi dati restano sul PC

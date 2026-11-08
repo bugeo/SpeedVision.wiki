@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Installation-EN) · [Deutsch](Installation-DE) · [Español](Instalacion-ES) · [Français](Installation-FR)
+
 # Installazione
 
 ## Cosa serve
@@ -40,4 +42,4 @@ Su un PC senza internet puoi copiare lì il modello a mano.
 
 ## Lingua
 
-L'interfaccia è in italiano, inglese, francese, tedesco e spagnolo. All'avvio segue la lingua di Windows; puoi cambiarla dal menu in alto a destra. Anche le esportazioni (nomi dei file, CSV, PDF) sono nella lingua scelta.
+L'interfaccia è in italiano, inglese, francese, tedesco e spagnolo. All'avvio segue la lingua di Windows; puoi cambiarla da «Impostazioni», in alto a destra. Anche le esportazioni (nomi dei file, CSV, PDF) sono nella lingua scelta.

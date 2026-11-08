@@ -1,0 +1,50 @@
+🌐 [Italiano](Novita) · [English](Whats-new-EN) · **Deutsch** · [Español](Novedades-ES) · [Français](Nouveautes-FR)
+
+# Neuigkeiten
+
+Die neuesten Verbesserungen, die neueste zuerst. Zu jeder gibt es einen Link auf die Seite, die sie erklärt.
+
+## November 2026
+
+### Einstellungen und Unterstützung des Projekts
+
+Sprache und Protokoll sind jetzt im Fenster «Einstellungen», das du mit dem Zahnrad oben rechts öffnest. Beim Start öffnet die Schaltfläche «Die Entwicklung dieser Anwendung unterstützen» unter «Datei wählen…» die Seite, auf der du mir einen Kaffee spendieren kannst.
+
+### Entfernung von der Karte im Entfernungsbereich
+
+Die Karte ist keine eigene Methode mehr: Im Bereich «Entfernung zwischen den Linien» öffnet die Schaltfläche «Auf der Karte ermitteln» die Karte, und die gemessene Entfernung kommt ins Feld zurück. Das geht mit den zwei vor Ort gemessenen Referenzen und mit dem Fluchtpunkt. Es gibt drei Methoden, in dieser Reihenfolge: vor Ort, mit Fluchtpunkt, mit einem Auto. Siehe [Kalibrierung](Kalibrierung-DE#entfernung-auf-der-karte-ermitteln).
+
+### Tempolimit in den Ergebnissen
+
+In den Ergebnissen gibt es jetzt ein Tempolimit (anfangs 50 km/h): Die Diagrammbereiche über dem Limit sind rot, schnellere Durchfahrten haben einen roten Rand und die Kachel «Bußgelder» zählt die Fahrzeuge über dem Limit. Der Filter ist jetzt ein zugeklappter Bereich, der sich bei Bedarf öffnet. Siehe [Ergebnisse und Export](Ergebnisse-und-Export-DE).
+
+### Messung am Vorderrad
+
+Die Geschwindigkeit wird an dem Punkt berechnet, an dem das **Vorderrad den Asphalt berührt**, nicht mehr an der Ecke des Fahrzeugrahmens.
+
+- Der Punkt liegt wie die Linien A und B auf der Fahrbahnebene, also gibt es keinen Parallaxenfehler. Die Ecke des Rahmens ist dagegen die Stoßstange, die über dem Boden liegt.
+- Es ist immer derselbe Punkt des Fahrzeugs, während der Rand des Rahmens «wackelt», während das Fahrzeug vorbeifährt (erst sieht man die Front, dann die Seite). In einem echten Video lagen die beiden Methoden 6 % auseinander.
+- Das Rad wird auch gefunden, wenn es bewegungsunscharf ist. Ist es bei einer Durchfahrt nicht zuverlässig, greift das Programm auf die Ecke des Rahmens zurück und zeigt das in den Ergebnissen an.
+
+Details: [So wird die Geschwindigkeit berechnet](Geschwindigkeitsberechnung-DE#der-bezugspunkt-am-fahrzeug).
+
+### Nichts zu installieren
+
+Das Zip der [Releases](https://github.com/bugeo/SpeedVision/releases) enthält bereits .NET und FFmpeg: entpacken und `SpeedVision.exe` starten. Siehe [Installation](Installation-DE).
+
+### Zwei PDF-Berichte und leichtere Verpixelung
+
+- Bei jedem Export entstehen `bericht.pdf` mit unverpixelten Bildern und `bericht_anonymisiert.pdf` mit verpixelten Fahrzeugen: Dieser ist zum Weitergeben gedacht.
+- Die Verpixelung verwendet kleinere Quadrate: Kennzeichen und Gesichter bleiben unlesbar, aber Form und Farbe des Fahrzeugs sind erkennbar.
+- Der Name des Videos erscheint nicht mehr im Streifen mit dem Logo.
+
+Siehe [Ergebnisse und Export](Ergebnisse-und-Export-DE) und [Datenschutz und Grenzen](Datenschutz-und-Grenzen-DE).
+
+### Einfachere Führung
+
+- **Datum und Uhrzeit des Aufnahmebeginns** in einem geführten Feld `__/__/____ __:__:__`: Du tippst nur die Ziffern. Siehe [Video](Video-DE#aufnahmebeginn).
+- **Das Programm geht selbst zum nächsten Schritt**, wenn du das Datum bestätigst (oder ohne Datum fortfährst) und wenn die Linien zwischen den Spuren passen: kein «Weiter» mehr in diesen Schritten.
+- **Schritt Straße in der richtigen Reihenfolge**: erst die Fahrbahnränder, dann die Anzahl der Spuren, dann die Linien zwischen den Spuren. Siehe [Straße](Strasse-DE).
+- **Beispielvideos**: Die Schaltfläche «Beispielvideos herunterladen» neben «Video öffnen» öffnet den Ordner mit den Testvideos.
+- Die manuelle Messung öffnest du aus den Ergebnissen mit «Bearbeiten»; sie ist kein Schritt der oberen Leiste mehr.
+- Neues Programmsymbol; das Logo oben öffnet die Website.

@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Manual-measurement-EN) · [Deutsch](Manuelle-Messung-DE) · [Español](Medicion-manual-ES) · [Français](Mesure-manuelle-FR)
+
 # Misura manuale
 
 Qui indichi tu la posizione del veicolo, fotogramma per fotogramma. Serve per:

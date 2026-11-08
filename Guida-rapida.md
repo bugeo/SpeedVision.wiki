@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Quick-start-EN) · [Deutsch](Schnellstart-DE) · [Español](Guia-rapida-ES) · [Français](Demarrage-rapide-FR)
+
 # Guida rapida
 
 Questa è la strada più breve per misurare le velocità in un video. Ogni passo ha la sua pagina con i dettagli. In ogni momento il programma evidenzia in verde il riquadro su cui agire e il pulsante da premere.
@@ -21,7 +23,7 @@ Premi «Analizza tutto». Al primo uso il programma scarica il modello. Alla fin
 1. disegna la linea A e la linea B su due segni a terra riconoscibili;
 2. scrivi la distanza tra le due linee, misurata sul posto con un metro.
 
-Se non puoi misurare sul posto, vedi gli altri tre metodi in [Calibrazione](Calibrazione).
+Se non puoi misurare sul posto, premi «Rileva su mappa» nel riquadro della distanza, oppure vedi gli altri due metodi in [Calibrazione](Calibrazione).
 
 ## 5. Controlla (se serve)
 

@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Road-EN) · [Deutsch](Strasse-DE) · [Español](Carretera-ES) · [Français](Route-FR)
+
 # Strada
 
 In questo passo indichi dove passano i veicoli. L'analisi considererà solo la strada, ignorando per esempio le auto parcheggiate o i passanti, e saprà in quale corsia passa ogni veicolo.

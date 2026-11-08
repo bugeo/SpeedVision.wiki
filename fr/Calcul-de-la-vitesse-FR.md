@@ -1,0 +1,44 @@
+🌐 [Italiano](Come-si-calcola-la-velocita) · [English](How-speed-is-calculated-EN) · [Deutsch](Geschwindigkeitsberechnung-DE) · [Español](Calculo-de-la-velocidad-ES) · **Français**
+
+# Calcul de la vitesse
+
+## Le principe
+
+Vitesse = distance entre les lignes A et B ÷ temps mis pour la parcourir.
+
+La distance vient de l'[étalonnage](Etalonnage-FR), en mètres. Le temps vient de la vidéo, et c'est là que se trouve la partie délicate : à 30 images par seconde, il s'écoule 33 millisecondes entre une image et la suivante, et à 50 km/h une voiture parcourt presque un demi-mètre.
+
+## Temps réels des images
+
+Chaque image a son propre horodatage lu dans le fichier, et non calculé comme « numéro d'image ÷ images par seconde ». Ainsi, les mesures restent correctes même avec les vidéos à fréquence d'images variable des téléphones.
+
+## L'instant du franchissement
+
+Pour chaque ligne :
+
+1. on cherche la paire d'images qui encadre le franchissement : avant, le véhicule est d'un côté de la ligne, après, de l'autre ;
+2. à partir de la distance en pixels entre le point de référence et la ligne, avant et après, on déduit à quelle fraction de l'intervalle le franchissement a eu lieu (interpolation) ;
+3. avec plusieurs points autour de la ligne, on utilise une droite de régression, qui réduit le bruit des clics ou du cadre.
+
+Si le véhicule apparaît déjà au-delà de la première ligne, l'instant n'est reconstruit en arrière que s'il manque au plus 120 ms ; sinon le passage est écarté.
+
+Les distances en pixels ne servent qu'à interpoler dans le temps : l'échelle en mètres vient toujours de l'étalonnage, la perspective n'introduit donc pas d'erreur dans ce calcul.
+
+## Le point de référence du véhicule
+
+Dans l'analyse automatique, le point préféré est celui où la **roue avant touche l'asphalte**.
+
+- Il se trouve sur le plan de la route, comme les lignes A et B : il n'y a pas d'erreur de parallaxe.
+- C'est toujours le même point du véhicule. Le coin du cadre, en revanche, correspond au pare-chocs, au-dessus du sol, et le bord du cadre change pendant le passage du véhicule : on voit d'abord l'avant, puis le flanc. Lors d'essais sur de vraies vidéos, cela décalait la vitesse de quelques pour cent.
+
+SpeedVision cherche les roues dans la partie basse du cadre de chaque véhicule : un disque avec un pneu sombre et une jante plus claire, qui touche le bas du cadre. Le centre est trouvé avec une précision inférieure au pixel, même quand la roue est floue. La roue avant n'est utilisée que si elle est trouvée sur la plupart des images et toujours à la même distance de l'avant ; les « roues » mal placées (ombres, roues cachées) sont écartées.
+
+Quand la roue n'est pas fiable (véhicule éloigné ou caché par un autre, obscurité, prise de vue de face), le point est le **coin inférieur du cadre** à l'avant du véhicule : le droit pour ceux qui vont de gauche à droite, le gauche pour ceux qui vont de droite à gauche.
+
+Les résultats, le PDF et `info.txt` indiquent pour chaque passage quel point a été utilisé (« roue avant » ou « coin du cadre »). Le point est le même pour l'entrée et pour la sortie.
+
+Dans la mesure manuelle, c'est vous qui choisissez le point : l'important est que ce soit toujours le même.
+
+## L'incertitude
+
+Chaque vitesse est accompagnée d'une incertitude en km/h, qui combine celles des deux instants de franchissement. Elle ne comprend pas l'erreur sur la distance entre les lignes, qui dépend de la méthode d'étalonnage et s'applique de la même manière à tous les passages.

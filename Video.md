@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Video-EN) · [Deutsch](Video-DE) · [Español](Video-ES) · [Français](Video-FR)
+
 # Video
 
 Il primo passo: apri il video da analizzare e controlla che sia letto correttamente.

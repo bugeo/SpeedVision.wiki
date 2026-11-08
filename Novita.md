@@ -1,8 +1,18 @@
+🌐 **Italiano** · [English](Whats-new-EN) · [Deutsch](Neuigkeiten-DE) · [Español](Novedades-ES) · [Français](Nouveautes-FR)
+
 # Novità
 
 Le migliorie più recenti, dalla più nuova. Per ognuna c'è il link alla pagina che la spiega.
 
 ## Novembre 2026
+
+### Impostazioni e sostegno al progetto
+
+Lingua e registro sono ora nella finestra «Impostazioni», con il pulsante a forma di ingranaggio in alto a destra. All'avvio, sotto «Scegli un file…», il pulsante «Supporta lo sviluppo di questa applicazione» apre la pagina per offrire un caffè.
+
+### Distanza dalla mappa nel riquadro della distanza
+
+La mappa non è più un metodo a parte: nel riquadro «Distanza tra le linee» il pulsante «Rileva su mappa» apre la mappa, e la distanza misurata torna nella casella. Si usa con i due riferimenti misurati sul campo e con il punto di fuga. I metodi sono tre, in quest'ordine: sul campo, con il punto di fuga, con un'auto. Vedi [Calibrazione](Calibrazione#distanza-rilevata-sulla-mappa).
 
 ### Limite di velocità nei risultati
 

@@ -1,3 +1,5 @@
+🌐 **Italiano** · [English](Development-EN) · [Deutsch](Entwicklung-DE) · [Español](Desarrollo-ES) · [Français](Developpement-FR)
+
 # Sviluppo
 
 SpeedVision è scritto in C# con WPF su .NET 10. È software libero con licenza [MIT](https://github.com/bugeo/SpeedVision/blob/main/LICENSE): segnalazioni e proposte sono benvenute nelle [Issues](https://github.com/bugeo/SpeedVision/issues), le modifiche nelle pull request.
@@ -27,12 +29,15 @@ src/
                                   esportazione CSV e PDF, traduzioni
   TrafficSpeedAnalyzer.Video      FFmpeg/FFprobe: metadati, indice dei fotogrammi, lettura esatta,
                                   stabilizzazione
-  TrafficSpeedAnalyzer.Detection  YOLOX con ONNX Runtime, gestione dei modelli, pipeline di analisi
-  TrafficSpeedAnalyzer.App        interfaccia WPF (WPF-UI), MVVM con CommunityToolkit.Mvvm
+  TrafficSpeedAnalyzer.Detection  YOLOX con ONNX Runtime (DirectML su Windows, CoreML su Mac), gestione dei modelli, pipeline di analisi
+  TrafficSpeedAnalyzer.Presentation  view model (MVVM con CommunityToolkit.Mvvm), esportazioni, immagini
+                                  con SkiaSharp: senza WPF, comune a Windows, Mac e Linux
+  TrafficSpeedAnalyzer.App        interfaccia WPF (WPF-UI) per Windows
 tests/
   TrafficSpeedAnalyzer.Core.Tests       traiettorie sintetiche a velocità nota, tracker, PDF, traduzioni
   TrafficSpeedAnalyzer.Video.Tests      parsing e video generati con contenuto noto
   TrafficSpeedAnalyzer.Detection.Tests  modello reale su video a velocità nota
+  TrafficSpeedAnalyzer.Presentation.Tests  view model senza interfaccia: misura manuale, domande, immagini esportate
 docs/                                   sito del progetto (GitHub Pages)
 ```
 
@@ -40,7 +45,7 @@ docs/                                   sito del progetto (GitHub Pages)
 
 ## Compilazione automatica e versioni
 
-Il workflow `.github/workflows/build.yml` compila ed esegue i test su Windows a ogni invio e a ogni pull request.
+Il workflow `.github/workflows/build.yml` compila ed esegue i test su Windows a ogni invio e a ogni pull request. Prova anche su un Mac con chip Apple (`macos-15`): compila FFmpeg con `scripts/build-ffmpeg-macos.sh` (x264 e vidstab, sorgenti fissati a commit precisi) ed esegue i test di calcolo, video, rilevamento e view model. Il rilevamento usa CoreML, accettato solo se dà gli stessi veicoli della CPU.
 
 Per pubblicare una versione crea un'etichetta `vX.Y.Z` (per esempio da Releases → Draft a new release): il workflow esegue `scripts/package-release.ps1`, che prepara lo zip autonomo per Windows (eseguibile con .NET incluso e FFmpeg nella cartella `ffmpeg`, scaricato da una versione fissa e verificato con SHA-256) e lo allega alla release. Per creare lo stesso zip in locale usa `scripts\package-release.ps1` (`scripts\publish.ps1` invece include l'FFmpeg installato sul PC); per cambiare la versione di FFmpeg modifica versione e SHA-256 in testa a `package-release.ps1`.
 
@@ -60,6 +65,8 @@ L'interfaccia è in italiano, inglese, francese, tedesco e spagnolo.
 - Un testo senza traduzione appare in italiano.
 
 Per aggiungere una lingua: crea `strings_xx.json` e aggiungi la lingua all'elenco `Loc.Languages` in `Loc.cs`, con il nome e la cultura per numeri e date.
+
+Anche il wiki è multilingua: le pagine italiane sono nella cartella `wiki`, le traduzioni in `wiki/en`, `wiki/de`, `wiki/es` e `wiki/fr`. Quando cambi una pagina italiana, aggiorna anche le sue traduzioni; la barra delle lingue in cima a ogni pagina porta alla stessa pagina nelle altre lingue.
 
 ## Elenco delle auto di riferimento
 
