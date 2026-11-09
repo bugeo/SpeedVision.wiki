@@ -6,6 +6,10 @@ Die neuesten Verbesserungen, die neueste zuerst. Zu jeder gibt es einen Link auf
 
 ## November 2026
 
+### Räder werden besser gefunden
+
+Das Vorderrad wird jetzt bei mehr Fahrzeugen gefunden: dunkle Autos, dunkle Felgen, große Fahrzeuge nah an der Kamera. Neben dem dunklen Reifen mit hellerer Felge betrachtet das Programm auch den Umriss des Reifens vor dem Asphalt und wählt das Vorderrad über die ganze Spur, indem es dem Rad folgt, das sich mit dem Fahrzeug bewegt. In einem Testvideo mit bekannten Geschwindigkeiten wird das Vorderrad jetzt bei allen 6 Fahrzeugen verwendet (vorher 4), und ein Transporter, der mit 31 statt 48 km/h gemessen wurde, ergibt jetzt 50. Siehe [So wird die Geschwindigkeit berechnet](Geschwindigkeitsberechnung-DE#der-bezugspunkt-am-fahrzeug).
+
 ### Einstellungen und Unterstützung des Projekts
 
 Sprache und Protokoll sind jetzt im Fenster «Einstellungen», das du mit dem Zahnrad oben rechts öffnest. Beim Start öffnet die Schaltfläche «Die Entwicklung dieser Anwendung unterstützen» unter «Datei wählen…» die Seite, auf der du mir einen Kaffee spendieren kannst.

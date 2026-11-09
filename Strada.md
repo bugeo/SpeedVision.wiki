@@ -13,7 +13,7 @@ Entrando nel passo compare una zona verde con quattro pallini agli angoli. Trasc
 - il bordo in alto è quello lontano dalla telecamera;
 - il bordo in basso è quello vicino.
 
-La zona è un quadrilatero libero, quindi può seguire la prospettiva. Quando è a posto premi «I bordi sono a posto».
+La zona è un quadrilatero libero, quindi può seguire la prospettiva. Quando è a posto premi «I bordi sono a posto»: il pulsante si accende appena sposti almeno un pallino.
 
 ## 2. Numero di corsie
 

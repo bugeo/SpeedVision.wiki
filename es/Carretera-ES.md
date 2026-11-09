@@ -13,7 +13,7 @@ Al entrar en el paso aparece una zona verde con cuatro puntos en las esquinas. A
 - el borde de arriba es el lejano de la cámara;
 - el borde de abajo es el cercano.
 
-La zona es un cuadrilátero libre, así que puede seguir la perspectiva. Cuando esté bien, pulsa «Los bordes están bien».
+La zona es un cuadrilátero libre, así que puede seguir la perspectiva. Cuando esté bien, pulsa «Los bordes están bien»: el botón se activa en cuanto mueves al menos un punto.
 
 ## 2. Número de carriles
 

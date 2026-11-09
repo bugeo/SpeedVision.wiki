@@ -16,6 +16,8 @@ dotnet test SpeedVision.sln -c Release
 dotnet run --project src/TrafficSpeedAnalyzer.App -c Release
 ```
 
+La nuova interfaccia multipiattaforma (Avalonia), ancora in sviluppo, si avvia con `dotnet run --project src/TrafficSpeedAnalyzer.Desktop -c Release`; i suoi test salvano una schermata per ogni passo nella cartella `screenshots` accanto ai test.
+
 Sotto Windows, `scripts\ci.cmd` compila ed esegue i test scrivendo tutto in `ci-log.txt`. Chiudi SpeedVision prima di compilare: i file in uso bloccano la compilazione.
 
 - I test video generano piccoli filmati con FFmpeg e controllano che ogni fotogramma letto sia esattamente quello richiesto; senza FFmpeg vengono saltati.
@@ -33,11 +35,13 @@ src/
   TrafficSpeedAnalyzer.Presentation  view model (MVVM con CommunityToolkit.Mvvm), esportazioni, immagini
                                   con SkiaSharp: senza WPF, comune a Windows, Mac e Linux
   TrafficSpeedAnalyzer.App        interfaccia WPF (WPF-UI) per Windows
+  TrafficSpeedAnalyzer.Desktop    interfaccia multipiattaforma (Avalonia) per Windows, Mac e Linux: in sviluppo
 tests/
   TrafficSpeedAnalyzer.Core.Tests       traiettorie sintetiche a velocità nota, tracker, PDF, traduzioni
   TrafficSpeedAnalyzer.Video.Tests      parsing e video generati con contenuto noto
   TrafficSpeedAnalyzer.Detection.Tests  modello reale su video a velocità nota
   TrafficSpeedAnalyzer.Presentation.Tests  view model senza interfaccia: misura manuale, domande, immagini esportate
+  TrafficSpeedAnalyzer.Desktop.Tests  finestra vera senza schermo: guida passo passo, linee disegnate col mouse, velocità attese, schermate
 docs/                                   sito del progetto (GitHub Pages)
 ```
 

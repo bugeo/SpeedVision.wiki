@@ -13,7 +13,7 @@ When you enter the step, a green area with four dots at its corners appears. Dra
 - the top edge is the one far from the camera;
 - the bottom edge is the one close to it.
 
-The area is a free quadrilateral, so it can follow the perspective. When it is right, press «The edges are right».
+The area is a free quadrilateral, so it can follow the perspective. When it is right, press «The edges are right»: the button lights up as soon as you move at least one dot.
 
 ## 2. Number of lanes
 

@@ -6,6 +6,10 @@ Les améliorations les plus récentes, de la plus nouvelle à la plus ancienne. 
 
 ## Novembre 2026
 
+### Roues mieux trouvées
+
+La roue avant est maintenant trouvée sur plus de véhicules : voitures sombres, jantes sombres, grands véhicules proches de la caméra. En plus du pneu sombre avec une jante plus claire, le programme regarde le contour du pneu sur l'asphalte et choisit la roue avant sur toute la trajectoire, en suivant celle qui se déplace avec le véhicule. Sur une vidéo de test aux vitesses connues, la roue avant est maintenant utilisée pour les 6 véhicules (4 avant), et une camionnette mesurée à 31 km/h au lieu de 48 donne maintenant 50. Voir [Calcul de la vitesse](Calcul-de-la-vitesse-FR#le-point-de-référence-du-véhicule).
+
 ### Paramètres et soutien au projet
 
 La langue et le journal sont maintenant dans la fenêtre « Paramètres », ouverte avec le bouton en forme d'engrenage en haut à droite. Au démarrage, sous « Choisir un fichier… », le bouton « Soutenir le développement de cette application » ouvre la page pour m'offrir un café.

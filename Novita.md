@@ -6,6 +6,10 @@ Le migliorie più recenti, dalla più nuova. Per ognuna c'è il link alla pagina
 
 ## Novembre 2026
 
+### Ruote trovate meglio
+
+La ruota anteriore ora è trovata su più veicoli: auto scure, cerchi scuri, veicoli grandi vicini alla camera. Oltre allo pneumatico scuro con il cerchio chiaro, il programma guarda il contorno dello pneumatico sull'asfalto e sceglie la ruota anteriore sull'intera traccia, seguendo quella che si muove con il veicolo. In un video di prova con velocità note la ruota anteriore è ora usata per tutti e 6 i veicoli (prima 4), e un furgone prima misurato a 31 km/h invece di 48 ora risulta a 50. Vedi [Come si calcola la velocità](Come-si-calcola-la-velocita#il-punto-di-riferimento-del-veicolo).
+
 ### Impostazioni e sostegno al progetto
 
 Lingua e registro sono ora nella finestra «Impostazioni», con il pulsante a forma di ingranaggio in alto a destra. All'avvio, sotto «Scegli un file…», il pulsante «Supporta lo sviluppo di questa applicazione» apre la pagina per offrire un caffè.

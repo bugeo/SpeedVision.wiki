@@ -13,7 +13,7 @@ Beim Betreten des Schritts erscheint ein grüner Bereich mit vier Punkten an den
 - der obere Rand ist der von der Kamera entfernte;
 - der untere Rand ist der nahe.
 
-Der Bereich ist ein freies Viereck und kann daher der Perspektive folgen. Wenn er passt, drücke «Die Ränder passen».
+Der Bereich ist ein freies Viereck und kann daher der Perspektive folgen. Wenn er passt, drücke «Die Ränder passen»: Die Schaltfläche wird aktiv, sobald du mindestens einen Punkt verschiebst.
 
 ## 2. Anzahl der Spuren
 

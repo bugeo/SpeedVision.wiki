@@ -13,7 +13,7 @@ En entrant dans l'étape apparaît une zone verte avec quatre points aux coins. 
 - le bord du haut est celui qui est éloigné de la caméra ;
 - le bord du bas est celui qui en est proche.
 
-La zone est un quadrilatère libre, elle peut donc suivre la perspective. Quand elle est en place, cliquez sur « Les bords sont en place ».
+La zone est un quadrilatère libre, elle peut donc suivre la perspective. Quand elle est en place, cliquez sur « Les bords sont en place » : le bouton s'active dès que vous déplacez au moins un point.
 
 ## 2. Nombre de voies
 

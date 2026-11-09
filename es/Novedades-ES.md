@@ -6,6 +6,10 @@ Las mejoras más recientes, de la más nueva a la más antigua. Cada una enlaza 
 
 ## Noviembre de 2026
 
+### Ruedas encontradas mejor
+
+La rueda delantera se encuentra ahora en más vehículos: coches oscuros, llantas oscuras, vehículos grandes cerca de la cámara. Además del neumático oscuro con la llanta más clara, el programa mira el contorno del neumático sobre el asfalto y elige la rueda delantera sobre toda la trayectoria, siguiendo la que se mueve con el vehículo. En un vídeo de prueba con velocidades conocidas la rueda delantera se usa ahora en los 6 vehículos (antes 4), y una furgoneta medida a 31 km/h en lugar de 48 ahora da 50. Consulta [Cómo se calcula la velocidad](Calculo-de-la-velocidad-ES#el-punto-de-referencia-del-vehículo).
+
 ### Ajustes y apoyo al proyecto
 
 El idioma y el registro están ahora en la ventana «Ajustes», que se abre con el botón del engranaje arriba a la derecha. Al arrancar, bajo «Elegir un archivo…», el botón «Apoya el desarrollo de esta aplicación» abre la página para invitarme a un café.
