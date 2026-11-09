@@ -6,9 +6,9 @@ The latest improvements, newest first. Each one links to the page that explains 
 
 ## November 2026
 
-### Wheels found more reliably
+### Only vehicles with a well-tracked wheel
 
-The front wheel is now found on more vehicles: dark cars, dark rims, large vehicles close to the camera. Besides the dark tyre with a lighter rim, the program also looks at the outline of the tyre against the road, and it chooses the front wheel over the whole track, following the one that moves with the vehicle. On a test video with known speeds the front wheel is now used for all 6 vehicles (4 before), and a van that was measured at 31 km/h instead of 48 now comes out at 50. See [How speed is calculated](How-speed-is-calculated-EN#the-vehicles-reference-point).
+The results show only the vehicles whose front wheel was tracked smoothly near lines A and B, where the speed is decided. The others are not shown and a notice says how many there are; a switch brings them back. In the «Vehicle analysis» step the counters (vehicles tracked, tracks discarded, still frames skipped) are now three boxes with an icon. See [How speed is calculated](How-speed-is-calculated-EN#the-vehicles-reference-point).
 
 ### Settings and supporting the project
 

@@ -6,9 +6,9 @@ Les améliorations les plus récentes, de la plus nouvelle à la plus ancienne. 
 
 ## Novembre 2026
 
-### Roues mieux trouvées
+### Seulement les véhicules à roue bien suivie
 
-La roue avant est maintenant trouvée sur plus de véhicules : voitures sombres, jantes sombres, grands véhicules proches de la caméra. En plus du pneu sombre avec une jante plus claire, le programme regarde le contour du pneu sur l'asphalte et choisit la roue avant sur toute la trajectoire, en suivant celle qui se déplace avec le véhicule. Sur une vidéo de test aux vitesses connues, la roue avant est maintenant utilisée pour les 6 véhicules (4 avant), et une camionnette mesurée à 31 km/h au lieu de 48 donne maintenant 50. Voir [Calcul de la vitesse](Calcul-de-la-vitesse-FR#le-point-de-référence-du-véhicule).
+Les résultats n'affichent que les véhicules dont la roue avant a été suivie régulièrement près des lignes A et B, là où la vitesse se décide. Les autres ne sont pas affichés et un avis indique leur nombre ; un interrupteur les fait réapparaître. À l'étape « Analyse des véhicules », les compteurs (véhicules suivis, pistes écartées, images sans mouvement sautées) sont maintenant trois cadres avec une icône. Voir [Calcul de la vitesse](Calcul-de-la-vitesse-FR#le-point-de-référence-du-véhicule).
 
 ### Paramètres et soutien au projet
 

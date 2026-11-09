@@ -6,9 +6,9 @@ Le migliorie più recenti, dalla più nuova. Per ognuna c'è il link alla pagina
 
 ## Novembre 2026
 
-### Ruote trovate meglio
+### Solo i veicoli con la ruota seguita bene
 
-La ruota anteriore ora è trovata su più veicoli: auto scure, cerchi scuri, veicoli grandi vicini alla camera. Oltre allo pneumatico scuro con il cerchio chiaro, il programma guarda il contorno dello pneumatico sull'asfalto e sceglie la ruota anteriore sull'intera traccia, seguendo quella che si muove con il veicolo. In un video di prova con velocità note la ruota anteriore è ora usata per tutti e 6 i veicoli (prima 4), e un furgone prima misurato a 31 km/h invece di 48 ora risulta a 50. Vedi [Come si calcola la velocità](Come-si-calcola-la-velocita#il-punto-di-riferimento-del-veicolo).
+Nei risultati compaiono solo i veicoli in cui la ruota anteriore è stata seguita con regolarità vicino alle linee A e B, dove si decide la velocità. Gli altri non sono mostrati e un avviso dice quanti sono; un interruttore li fa ricomparire. Nel passo «Analisi veicoli» i contatori (veicoli tracciati, tracce scartate, fotogrammi fermi saltati) sono ora tre riquadri con un'icona. Vedi [Come si calcola la velocità](Come-si-calcola-la-velocita#il-punto-di-riferimento-del-veicolo).
 
 ### Impostazioni e sostegno al progetto
 

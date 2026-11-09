@@ -6,9 +6,9 @@ Die neuesten Verbesserungen, die neueste zuerst. Zu jeder gibt es einen Link auf
 
 ## November 2026
 
-### Räder werden besser gefunden
+### Nur Fahrzeuge mit gut verfolgtem Rad
 
-Das Vorderrad wird jetzt bei mehr Fahrzeugen gefunden: dunkle Autos, dunkle Felgen, große Fahrzeuge nah an der Kamera. Neben dem dunklen Reifen mit hellerer Felge betrachtet das Programm auch den Umriss des Reifens vor dem Asphalt und wählt das Vorderrad über die ganze Spur, indem es dem Rad folgt, das sich mit dem Fahrzeug bewegt. In einem Testvideo mit bekannten Geschwindigkeiten wird das Vorderrad jetzt bei allen 6 Fahrzeugen verwendet (vorher 4), und ein Transporter, der mit 31 statt 48 km/h gemessen wurde, ergibt jetzt 50. Siehe [So wird die Geschwindigkeit berechnet](Geschwindigkeitsberechnung-DE#der-bezugspunkt-am-fahrzeug).
+Die Ergebnisse zeigen nur die Fahrzeuge, deren Vorderrad nahe den Linien A und B gleichmäßig verfolgt wurde, dort, wo sich die Geschwindigkeit entscheidet. Die anderen werden nicht angezeigt, ein Hinweis nennt ihre Zahl; ein Schalter holt sie zurück. Im Schritt «Fahrzeuganalyse» sind die Zähler (verfolgte Fahrzeuge, verworfene Spuren, übersprungene Standbilder) jetzt drei Felder mit Symbol. Siehe [So wird die Geschwindigkeit berechnet](Geschwindigkeitsberechnung-DE#der-bezugspunkt-am-fahrzeug).
 
 ### Einstellungen und Unterstützung des Projekts
 
