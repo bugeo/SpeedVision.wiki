@@ -17,11 +17,15 @@ Von oben nach unten findest du:
 
 Wählst du eine Durchfahrt aus, erscheinen ihre Schaltflächen:
 
-- «Zur Einfahrt» und «Zur Ausfahrt» zeigen die Bilder, in denen die Linien überquert werden;
-- «Bearbeiten» öffnet sie in der [manuellen Messung](Manuelle-Messung-DE);
-- «Löschen» entfernt sie.
+- «Einfahrt» und «Ausfahrt» zeigen die Bilder, in denen die Linien überquert werden (bei einem verworfenen Fahrzeug ohne Durchfahrt das erste und letzte Bild, in dem es verfolgt wird);
+- «Bearbeiten» korrigiert die Punkte direkt in der Liste, mit «Bearbeitung abbrechen» und «Bearbeitung speichern»: Gespeichert bleibt das Fahrzeug in seinem Reiter, bis du es verschiebst;
+- die anderen Schaltflächen verschieben das Fahrzeug zwischen den Reitern (unten). Kein Fahrzeug wird gelöscht.
 
-Änderst du die Kalibrierung, sind manche Messungen eventuell nicht mehr gültig (zum Beispiel ein Fahrzeug, das nicht mehr beide Linien überquert): Sie werden ausgeschlossen und ein Hinweis erscheint. Du kannst die Kalibrierung wiederherstellen oder alle mit «Ungültige Messungen löschen» entfernen.
+Die Fahrzeuge sind auf drei Reiter verteilt:
+
+- **Korrekt**: die zuverlässigen Messungen; nur sie gehen in Statistik, Diagramm, CSV-Export und PDF ein. «Zu korrigieren» verschiebt eine Durchfahrt in den nächsten Reiter.
+- **Zu korrigieren**: automatische Messungen, bei denen das Vorderrad nahe den Linien A und B nicht gut verfolgt wurde (siehe [So wird die Geschwindigkeit berechnet](Geschwindigkeitsberechnung-DE#der-bezugspunkt-am-fahrzeug)), und die, die du aus den korrekten genommen hast. «Zu gültigen Durchfahrten verschieben» holt sie zu den korrekten zurück, «Löschen» verschiebt sie zu den verworfenen.
+- **Verworfen**: von der Analyse verfolgte Fahrzeuge ohne gültige Durchfahrt zwischen den Linien (zum Beispiel überqueren sie nicht beide, oder nach einer Änderung der Kalibrierung nicht mehr), und die aus «Zu korrigieren» gelöschten. Statt der Geschwindigkeit steht der Grund da. Sie werden mit «Bearbeiten» korrigiert und, wenn sie eine gültige Durchfahrt haben, mit «Zu gültigen Durchfahrten verschieben» zu den korrekten zurückgeholt.
 
 Ist die Kalibrierung mit einem Auto noch nicht vollständig, bleiben die Geschwindigkeiten verborgen: Der Abstand zwischen den Linien ist nur vorläufig.
 

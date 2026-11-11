@@ -6,9 +6,17 @@ Les améliorations les plus récentes, de la plus nouvelle à la plus ancienne. 
 
 ## Novembre 2026
 
-### Seulement les véhicules à roue bien suivie
+### Trois onglets dans les résultats : corrects, à corriger, écartés
 
-Les résultats n'affichent que les véhicules dont la roue avant a été suivie régulièrement près des lignes A et B, là où la vitesse se décide. Les autres ne sont pas affichés et un avis indique leur nombre ; un interrupteur les fait réapparaître. À l'étape « Analyse des véhicules », les compteurs (véhicules suivis, pistes écartées, images sans mouvement sautées) sont maintenant trois cadres avec une icône. Voir [Calcul de la vitesse](Calcul-de-la-vitesse-FR#le-point-de-référence-du-véhicule).
+Les résultats ont un troisième onglet, « Écartés », avec les véhicules suivis par l'analyse sans passage valide entre les lignes A et B : avant, ils n'étaient pas visibles. Ils se gèrent comme ceux à corriger. Plus aucun véhicule n'est supprimé : « Supprimer » déplace un véhicule de « À corriger » vers « Écartés », et le bouton des passages corrects s'appelle maintenant « À corriger ». Voir [Résultats et export](Resultats-et-export-FR).
+
+### Roues trouvées par un réseau de neurones
+
+Le point où la roue avant touche l'asphalte est maintenant trouvé par un petit réseau de neurones, inclus dans le programme et exécuté sur votre ordinateur. Il a été entraîné sur des vidéos synthétiques du simulateur de route 3D et sur de vraies voitures marquées à la main. Sur une vidéo synthétique de test que le réseau n'a pas vue pendant l'entraînement, l'erreur moyenne de vitesse est passée de 1,8 % à 0,3 %, et la roue est trouvée sur presque toutes les images au lieu d'environ la moitié. L'ancienne méthode reste disponible : à choisir dans « Paramètres », « Mesure avec la roue », « Comment trouver les roues ». Voir [Comment la vitesse est calculée](Calcul-de-la-vitesse-FR).
+
+### Passages corrects et non valides
+
+Dans les résultats, les passages sont répartis en deux onglets. « Passages corrects » contient ceux dont la roue avant a été suivie régulièrement près des lignes A et B, là où la vitesse se décide : seuls ceux-ci entrent dans les statistiques, le graphique, l'export et les PDF. Les autres sont dans « Non valides » : on peut les corriger avec « Modifier », directement dans la liste, et les ramener avec « Déplacer vers les passages valides ». Dans les passages corrects, le bouton « Non valide » déplace un passage vers les non valides sans le supprimer. À l'étape « Analyse des véhicules », les compteurs (véhicules suivis, pistes écartées, images sans mouvement sautées) sont maintenant trois cadres avec une icône. Voir [Résultats et export](Resultats-et-export-FR).
 
 ### Paramètres et soutien au projet
 

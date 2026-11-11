@@ -13,6 +13,8 @@ Press «Analyse all»: the program finds the vehicles in every frame and follows
 
 ## Model
 
+Model, acceleration and options are chosen in the «Settings» window, at the top right; they cannot be changed during the analysis. The default model is YOLOX-S.
+
 | Model | When to use it |
 |---|---|
 | Accurate (YOLOX-S) | recommended |

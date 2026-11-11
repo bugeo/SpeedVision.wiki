@@ -6,9 +6,17 @@ Die neuesten Verbesserungen, die neueste zuerst. Zu jeder gibt es einen Link auf
 
 ## November 2026
 
-### Nur Fahrzeuge mit gut verfolgtem Rad
+### Drei Reiter in den Ergebnissen: korrekt, zu korrigieren, verworfen
 
-Die Ergebnisse zeigen nur die Fahrzeuge, deren Vorderrad nahe den Linien A und B gleichmäßig verfolgt wurde, dort, wo sich die Geschwindigkeit entscheidet. Die anderen werden nicht angezeigt, ein Hinweis nennt ihre Zahl; ein Schalter holt sie zurück. Im Schritt «Fahrzeuganalyse» sind die Zähler (verfolgte Fahrzeuge, verworfene Spuren, übersprungene Standbilder) jetzt drei Felder mit Symbol. Siehe [So wird die Geschwindigkeit berechnet](Geschwindigkeitsberechnung-DE#der-bezugspunkt-am-fahrzeug).
+In den Ergebnissen gibt es einen dritten Reiter, «Verworfen», mit den von der Analyse verfolgten Fahrzeugen ohne gültige Durchfahrt zwischen den Linien A und B: Bisher waren sie nicht zu sehen. Sie werden wie die zu korrigierenden behandelt. Kein Fahrzeug wird mehr gelöscht: «Löschen» verschiebt ein Fahrzeug von «Zu korrigieren» zu «Verworfen», und die Schaltfläche der korrekten Durchfahrten heißt jetzt «Zu korrigieren». Siehe [Ergebnisse und Export](Ergebnisse-und-Export-DE).
+
+### Räder mit einem neuronalen Netz gefunden
+
+Den Punkt, an dem das Vorderrad den Asphalt berührt, findet jetzt ein kleines neuronales Netz, im Programm enthalten und auf deinem Computer ausgeführt. Es wurde mit synthetischen Videos des 3D-Straßensimulators und mit von Hand markierten echten Autos trainiert. In einem synthetischen Testvideo, das das Netz beim Training nicht gesehen hat, sank der mittlere Geschwindigkeitsfehler von 1,8 % auf 0,3 %, und das Rad wird in fast allen Bildern gefunden statt in etwa der Hälfte. Die bisherige Methode bleibt verfügbar: unter «Einstellungen», «Messung mit dem Rad», «Wie die Räder gefunden werden». Siehe [Wie die Geschwindigkeit berechnet wird](Geschwindigkeitsberechnung-DE).
+
+### Korrekte und ungültige Durchfahrten
+
+In den Ergebnissen sind die Durchfahrten auf zwei Reiter verteilt. Unter «Korrekte Durchfahrten» stehen die, deren Vorderrad nahe den Linien A und B gleichmäßig verfolgt wurde, dort, wo sich die Geschwindigkeit entscheidet: Nur diese gehen in Statistik, Diagramm, Export und PDF ein. Die anderen stehen unter «Ungültig»: Man kann sie mit «Bearbeiten» direkt in der Liste korrigieren und mit «Zu gültigen Durchfahrten verschieben» zurückholen. Bei den korrekten Durchfahrten verschiebt die Schaltfläche «Ungültig» eine Durchfahrt zu den ungültigen, ohne sie zu löschen. Im Schritt «Fahrzeuganalyse» sind die Zähler (verfolgte Fahrzeuge, verworfene Spuren, übersprungene Standbilder) jetzt drei Felder mit Symbol. Siehe [Ergebnisse und Export](Ergebnisse-und-Export-DE).
 
 ### Einstellungen und Unterstützung des Projekts
 

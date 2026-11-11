@@ -13,6 +13,8 @@ Pulsa «Analizar todo»: el programa encuentra los vehículos en cada fotograma 
 
 ## Modelo
 
+El modelo, la aceleración y las opciones se eligen en la ventana «Ajustes», arriba a la derecha; durante el análisis no se pueden cambiar. El modelo predeterminado es YOLOX-S.
+
 | Modelo | Cuándo usarlo |
 |---|---|
 | Preciso (YOLOX-S) | recomendado |

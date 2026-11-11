@@ -13,6 +13,8 @@ Premi «Analizza tutto»: il programma trova i veicoli in ogni fotogramma e li s
 
 ## Modello
 
+Modello, accelerazione e opzioni si scelgono nella finestra «Impostazioni», in alto a destra; durante l'analisi non si possono cambiare. Il modello di partenza è YOLOX-S.
+
 | Modello | Quando usarlo |
 |---|---|
 | Preciso (YOLOX-S) | consigliato |

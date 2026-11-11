@@ -13,6 +13,8 @@ Drücke «Alles analysieren»: Das Programm findet die Fahrzeuge in jedem Bild u
 
 ## Modell
 
+Modell, Beschleunigung und Optionen wählst du im Fenster «Einstellungen» oben rechts; während der Analyse lassen sie sich nicht ändern. Das voreingestellte Modell ist YOLOX-S.
+
 | Modell | Wann verwenden |
 |---|---|
 | Präzise (YOLOX-S) | empfohlen |

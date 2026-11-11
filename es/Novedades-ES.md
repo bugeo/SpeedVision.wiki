@@ -6,9 +6,17 @@ Las mejoras más recientes, de la más nueva a la más antigua. Cada una enlaza 
 
 ## Noviembre de 2026
 
-### Solo los vehículos con la rueda bien seguida
+### Tres pestañas en los resultados: correctos, por corregir, descartados
 
-Los resultados muestran solo los vehículos cuya rueda delantera se siguió de forma regular cerca de las líneas A y B, donde se decide la velocidad. Los demás no se muestran y un aviso dice cuántos son; un interruptor los hace reaparecer. En el paso «Análisis de vehículos» los contadores (vehículos seguidos, trayectorias descartadas, fotogramas sin movimiento saltados) son ahora tres recuadros con un icono. Consulta [Cómo se calcula la velocidad](Calculo-de-la-velocidad-ES#el-punto-de-referencia-del-vehículo).
+En los resultados hay una tercera pestaña, «Descartados», con los vehículos seguidos por el análisis sin un paso válido entre las líneas A y B: antes no se veían. Se tratan como los que hay que corregir. Ya no se borra ningún vehículo: «Eliminar» mueve un vehículo de «Por corregir» a «Descartados», y el botón de los pasos correctos ahora se llama «Por corregir». Consulta [Resultados y exportación](Resultados-y-exportacion-ES).
+
+### Ruedas encontradas con una red neuronal
+
+El punto donde la rueda delantera toca el asfalto ahora lo encuentra una pequeña red neuronal, incluida en el programa y ejecutada en tu ordenador. Se entrenó con vídeos sintéticos del simulador de carretera 3D y con coches reales marcados a mano. En un vídeo sintético de prueba que la red no vio durante el entrenamiento el error medio de la velocidad bajó del 1,8 % al 0,3 %, y la rueda se encuentra en casi todos los fotogramas en lugar de en la mitad. El método anterior sigue disponible: se elige en «Ajustes», «Medición con la rueda», «Cómo encontrar las ruedas». Consulta [Cómo se calcula la velocidad](Calculo-de-la-velocidad-ES).
+
+### Pasos correctos y no válidos
+
+En los resultados los pasos están divididos en dos pestañas. En «Pasos correctos» están aquellos cuya rueda delantera se siguió de forma regular cerca de las líneas A y B, donde se decide la velocidad: solo estos entran en estadísticas, gráfico, exportación y PDF. Los demás están en «No válidos»: se pueden corregir con «Editar», directamente en la lista, y devolver con «Mover a pasos válidos». En los pasos correctos el botón «No válido» mueve un paso a los no válidos sin borrarlo. En el paso «Análisis de vehículos» los contadores (vehículos seguidos, trayectorias descartadas, fotogramas sin movimiento saltados) son ahora tres recuadros con un icono. Consulta [Resultados y exportación](Resultados-y-exportacion-ES).
 
 ### Ajustes y apoyo al proyecto
 

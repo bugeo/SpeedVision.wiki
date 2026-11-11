@@ -17,11 +17,15 @@ From top to bottom you find:
 
 When you select a passage, its buttons appear:
 
-- «Go to entry» and «Go to exit» show the frames where the lines are crossed;
-- «Edit» opens it in the [Manual measurement](Manual-measurement-EN);
-- «Delete» removes it.
+- «Entry» and «Exit» show the frames where the lines are crossed (for a discarded vehicle without a passage, the first and last frame in which it is tracked);
+- «Edit» fixes its points right in the list, with «Cancel edit» and «Save edit»: once saved, the vehicle stays in its tab until you move it;
+- the other buttons move the vehicle between the tabs (below). No vehicle is deleted.
 
-If you change the calibration, some measurements may no longer be valid (for example a vehicle that no longer crosses both lines): they are excluded and a warning appears. You can restore the calibration or remove them all with «Delete the invalid measurements».
+Vehicles are split into three tabs:
+
+- **Correct**: the reliable measurements; only these go into the statistics, the chart, the CSV export and the PDFs. «To correct» moves a passage to the next tab.
+- **To correct**: automatic measurements in which the front wheel was not tracked well near lines A and B (see [How speed is calculated](How-speed-is-calculated-EN#the-vehicles-reference-point)) and those you removed from the correct ones. «Move to valid passages» brings them back among the correct ones, «Delete» moves them to the discarded ones.
+- **Discarded**: vehicles tracked by the analysis that have no valid passage between the lines (for example they do not cross both, or no longer cross them after a calibration change), and those deleted from «To correct». The reason is shown instead of the speed. Fix them with «Edit» and, if they have a valid passage, bring them back among the correct ones with «Move to valid passages».
 
 If the calibration with a car is not complete yet, the speeds stay hidden: the distance between the lines is only provisional.
 

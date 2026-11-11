@@ -13,7 +13,7 @@ Entrando nel passo compare una zona verde con quattro pallini agli angoli. Trasc
 - il bordo in alto è quello lontano dalla telecamera;
 - il bordo in basso è quello vicino.
 
-La zona è un quadrilatero libero, quindi può seguire la prospettiva. Quando è a posto premi «I bordi sono a posto»: il pulsante si accende appena sposti almeno un pallino.
+La zona è un quadrilatero libero, quindi può seguire la prospettiva. Quando è a posto premi «I bordi sono a posto»: il pulsante compare dopo che hai spostato tutti e quattro i pallini (sotto il titolo c'è scritto quanti ne mancano). Mentre lavori sui bordi, il video ha la cornice verde: è lì che devi agire.
 
 ## 2. Numero di corsie
 
@@ -26,6 +26,6 @@ Con più corsie, una linea tratteggiata bianca segna ogni separazione. Portala s
 - trascina i pallini alle estremità per seguire la prospettiva;
 - trascina il pallino centrale per spostare la linea intera.
 
-In questa parte puoi ancora ritoccare gli angoli della strada. Premi «Le linee sono a posto»: il programma passa da solo all'[analisi dei veicoli](Analisi-veicoli). Con una sola corsia non ci sono linee da sistemare: ci passa subito dopo la scelta del numero di corsie.
+In questa parte puoi ancora ritoccare gli angoli della strada. Anche qui il video ha la cornice verde. «Le linee sono a posto» compare dopo che hai spostato almeno una linea; premilo: il programma passa da solo all'[analisi dei veicoli](Analisi-veicoli). Con una sola corsia non ci sono linee da sistemare: ci passa subito dopo la scelta del numero di corsie.
 
 «Ricomincia» riporta la zona verde nella posizione iniziale e riparte dai bordi.

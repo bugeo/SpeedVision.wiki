@@ -13,7 +13,7 @@ Al entrar en el paso aparece una zona verde con cuatro puntos en las esquinas. A
 - el borde de arriba es el lejano de la cámara;
 - el borde de abajo es el cercano.
 
-La zona es un cuadrilátero libre, así que puede seguir la perspectiva. Cuando esté bien, pulsa «Los bordes están bien»: el botón se activa en cuanto mueves al menos un punto.
+La zona es un cuadrilátero libre, así que puede seguir la perspectiva. Cuando esté bien, pulsa «Los bordes están bien»: el botón aparece después de mover los cuatro puntos (la tarjeta indica cuántos faltan). Mientras trabajas en los bordes, el vídeo tiene un marco verde: es ahí donde debes actuar.
 
 ## 2. Número de carriles
 
@@ -26,6 +26,6 @@ Con más de un carril, una línea blanca discontinua marca cada separación. Ll�
 - arrastra los puntos de los extremos para seguir la perspectiva;
 - arrastra el punto central para mover la línea entera.
 
-En esta parte aún puedes retocar las esquinas de la carretera. Pulsa «Las líneas están bien»: el programa pasa solo al [análisis de vehículos](Analisis-de-vehiculos-ES). Con un solo carril no hay líneas que ajustar: pasa enseguida tras elegir el número de carriles.
+En esta parte aún puedes retocar las esquinas de la carretera. También aquí el vídeo tiene un marco verde. «Las líneas están bien» aparece después de mover al menos una línea; púlsalo: el programa pasa solo al [análisis de vehículos](Analisis-de-vehiculos-ES). Con un solo carril no hay líneas que ajustar: pasa enseguida tras elegir el número de carriles.
 
 «Empezar de nuevo» devuelve la zona verde a su posición inicial y vuelve a empezar por los bordes.

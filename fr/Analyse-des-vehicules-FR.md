@@ -13,6 +13,8 @@ Cliquez sur « Tout analyser » : le programme trouve les véhicules dans chaque
 
 ## Modèle
 
+Le modèle, l'accélération et les options se choisissent dans la fenêtre « Paramètres », en haut à droite ; ils ne peuvent pas être modifiés pendant l'analyse. Le modèle par défaut est YOLOX-S.
+
 | Modèle | Quand l'utiliser |
 |---|---|
 | Précis (YOLOX-S) | recommandé |

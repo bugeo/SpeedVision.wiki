@@ -13,7 +13,7 @@ En entrant dans l'étape apparaît une zone verte avec quatre points aux coins. 
 - le bord du haut est celui qui est éloigné de la caméra ;
 - le bord du bas est celui qui en est proche.
 
-La zone est un quadrilatère libre, elle peut donc suivre la perspective. Quand elle est en place, cliquez sur « Les bords sont en place » : le bouton s'active dès que vous déplacez au moins un point.
+La zone est un quadrilatère libre, elle peut donc suivre la perspective. Quand elle est en place, cliquez sur « Les bords sont en place » : le bouton apparaît après que vous avez déplacé les quatre points (la carte indique combien il en reste). Pendant que vous travaillez sur les bords, la vidéo a un cadre vert : c'est là qu'il faut agir.
 
 ## 2. Nombre de voies
 
@@ -26,6 +26,6 @@ Avec plusieurs voies, une ligne blanche pointillée marque chaque séparation. P
 - faites glisser les points aux extrémités pour suivre la perspective ;
 - faites glisser le point central pour déplacer toute la ligne.
 
-Dans cette partie, vous pouvez encore retoucher les coins de la route. Cliquez sur « Les lignes sont en place » : le programme passe tout seul à l'[analyse des véhicules](Analyse-des-vehicules-FR). Avec une seule voie, il n'y a pas de lignes à placer : il y passe dès que vous avez choisi le nombre de voies.
+Dans cette partie, vous pouvez encore retoucher les coins de la route. Ici aussi, la vidéo a un cadre vert. « Les lignes sont en place » apparaît après que vous avez déplacé au moins une ligne ; cliquez dessus : le programme passe tout seul à l'[analyse des véhicules](Analyse-des-vehicules-FR). Avec une seule voie, il n'y a pas de lignes à placer : il y passe dès que vous avez choisi le nombre de voies.
 
 « Recommencer » remet la zone verte dans sa position de départ et reprend à partir des bords.

@@ -17,11 +17,15 @@ De haut en bas, vous trouvez :
 
 Quand vous sélectionnez un passage, ses boutons apparaissent :
 
-- « Aller à l'entrée » et « Aller à la sortie » montrent les images où les lignes sont franchies ;
-- « Modifier » l'ouvre dans la [mesure manuelle](Mesure-manuelle-FR) ;
-- « Supprimer » le retire.
+- « Entrée » et « Sortie » montrent les images où les lignes sont franchies (pour un véhicule écarté sans passage, la première et la dernière image où il est suivi) ;
+- « Modifier » en corrige les points directement dans la liste, avec « Annuler la modification » et « Enregistrer la modification » : une fois enregistré, le véhicule reste dans son onglet jusqu'à ce que vous le déplaciez ;
+- les autres boutons déplacent le véhicule entre les onglets (ci-dessous). Aucun véhicule n'est supprimé.
 
-Si vous changez l'étalonnage, certaines mesures peuvent ne plus être valables (par exemple un véhicule qui ne franchit plus les deux lignes) : elles sont exclues et un avertissement apparaît. Vous pouvez rétablir l'étalonnage ou toutes les retirer avec « Supprimer les mesures non valides ».
+Les véhicules sont répartis en trois onglets :
+
+- **Corrects** : les mesures fiables ; seules celles-ci entrent dans les statistiques, le graphique, l'export CSV et les PDF. « À corriger » déplace un passage vers l'onglet suivant.
+- **À corriger** : les mesures automatiques où la roue avant n'a pas été bien suivie près des lignes A et B (voir [Calcul de la vitesse](Calcul-de-la-vitesse-FR#le-point-de-référence-du-véhicule)) et celles que vous avez retirées des corrects. « Déplacer vers les passages valides » les ramène parmi les corrects, « Supprimer » les déplace vers les écartés.
+- **Écartés** : les véhicules suivis par l'analyse sans passage valide entre les lignes (par exemple ils ne franchissent pas les deux, ou plus après un changement d'étalonnage), et ceux supprimés de « À corriger ». À la place de la vitesse figure le motif. On les corrige avec « Modifier » et, s'ils ont un passage valide, on les ramène parmi les corrects avec « Déplacer vers les passages valides ».
 
 Si l'étalonnage avec une voiture n'est pas encore terminé, les vitesses restent masquées : la distance entre les lignes n'est que provisoire.
 

@@ -6,9 +6,17 @@ Le migliorie più recenti, dalla più nuova. Per ognuna c'è il link alla pagina
 
 ## Novembre 2026
 
-### Solo i veicoli con la ruota seguita bene
+### Tre linguette nei risultati: corretti, da correggere, scartati
 
-Nei risultati compaiono solo i veicoli in cui la ruota anteriore è stata seguita con regolarità vicino alle linee A e B, dove si decide la velocità. Gli altri non sono mostrati e un avviso dice quanti sono; un interruttore li fa ricomparire. Nel passo «Analisi veicoli» i contatori (veicoli tracciati, tracce scartate, fotogrammi fermi saltati) sono ora tre riquadri con un'icona. Vedi [Come si calcola la velocità](Come-si-calcola-la-velocita#il-punto-di-riferimento-del-veicolo).
+Nei risultati c'è una terza linguetta, «Scartati», con i veicoli seguiti dall'analisi che non hanno un passaggio valido tra le linee A e B: prima non si vedevano. Si correggono come quelli da correggere. Nessun veicolo viene più cancellato: «Elimina» sposta un veicolo da «Da correggere» a «Scartati», e il pulsante dei passaggi corretti ora si chiama «Da correggere». Vedi [Risultati ed esportazione](Risultati-ed-esportazione).
+
+### Ruote trovate con una rete neurale
+
+Il punto in cui la ruota anteriore tocca l'asfalto ora lo trova una piccola rete neurale, inclusa nel programma ed eseguita sul tuo computer. È stata addestrata su video sintetici del Simulatore strada 3D e su auto vere segnate a mano. Su un video sintetico di prova che la rete non ha visto in allenamento l'errore medio sulla velocità è sceso dall'1,8% allo 0,3%, e la ruota è trovata in quasi tutti i fotogrammi invece che in circa la metà. Il metodo precedente resta disponibile: si sceglie in «Impostazioni», «Misura con la ruota», «Come trovare le ruote». Vedi [Come si calcola la velocità](Come-si-calcola-la-velocita).
+
+### Passaggi corretti e non validi
+
+Nei risultati i passaggi sono divisi in due linguette. In «Passaggi corretti» ci sono quelli in cui la ruota anteriore è stata seguita con regolarità vicino alle linee A e B, dove si decide la velocità: solo questi entrano in statistiche, grafico, esportazione e PDF. Gli altri sono in «Non validi»: si possono correggere con «Modifica», direttamente nell'elenco, e riportare tra i corretti con «Sposta in passaggi validi». Nei passaggi corretti il pulsante «Non valido» sposta un passaggio tra i non validi, senza cancellarlo. Nel passo «Analisi veicoli» i contatori (veicoli tracciati, tracce scartate, fotogrammi fermi saltati) sono ora tre riquadri con un'icona. Vedi [Risultati ed esportazione](Risultati-ed-esportazione).
 
 ### Impostazioni e sostegno al progetto
 

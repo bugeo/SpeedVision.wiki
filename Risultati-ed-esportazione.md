@@ -17,11 +17,15 @@ Dall'alto in basso trovi:
 
 Selezionando un passaggio compaiono i suoi pulsanti:
 
-- «Vai all'ingresso» e «Vai all'uscita» mostrano i fotogrammi dell'attraversamento delle linee;
-- «Modifica» lo apre nella [Misura manuale](Misura-manuale);
-- «Elimina» lo toglie.
+- «Ingresso» e «Uscita» mostrano i fotogrammi dell'attraversamento delle linee (per un veicolo scartato senza passaggio, il primo e l'ultimo fotogramma in cui è seguito);
+- «Modifica» ne corregge i punti direttamente nell'elenco, con «Annulla modifica» e «Salva modifica»: salvato, il veicolo resta nella sua linguetta finché non lo sposti tu;
+- gli altri pulsanti spostano il veicolo tra le linguette (sotto). Nessun veicolo viene cancellato.
 
-Se cambi la calibrazione, alcune misure possono non essere più valide (per esempio un veicolo che non attraversa più entrambe le linee): vengono escluse e compare un avviso. Puoi ripristinare la calibrazione oppure toglierle tutte con «Elimina le misure non valide».
+I veicoli sono divisi in tre linguette:
+
+- **Corretti**: le misure affidabili; solo queste entrano nelle statistiche, nel grafico, nell'esportazione CSV e nei PDF. «Da correggere» sposta un passaggio nella linguetta seguente.
+- **Da correggere**: le misure automatiche in cui la ruota anteriore non è stata seguita bene vicino alle linee A e B (vedi [Come si calcola la velocità](Come-si-calcola-la-velocita#il-punto-di-riferimento-del-veicolo)) e quelle che hai tolto dai corretti. «Sposta in passaggi validi» le riporta tra i corretti, «Elimina» le sposta tra gli scartati.
+- **Scartati**: i veicoli seguiti dall'analisi che non hanno un passaggio valido tra le linee (per esempio non le attraversano entrambe, o non le attraversano più dopo un cambio di calibrazione), e quelli eliminati da «Da correggere». Al posto della velocità c'è il motivo. Si correggono con «Modifica» e, se hanno un passaggio valido, si riportano tra i corretti con «Sposta in passaggi validi».
 
 Se la calibrazione con un'auto non è ancora completa, le velocità restano nascoste: la distanza tra le linee è solo provvisoria.
 

@@ -13,7 +13,7 @@ Beim Betreten des Schritts erscheint ein grüner Bereich mit vier Punkten an den
 - der obere Rand ist der von der Kamera entfernte;
 - der untere Rand ist der nahe.
 
-Der Bereich ist ein freies Viereck und kann daher der Perspektive folgen. Wenn er passt, drücke «Die Ränder passen»: Die Schaltfläche wird aktiv, sobald du mindestens einen Punkt verschiebst.
+Der Bereich ist ein freies Viereck und kann daher der Perspektive folgen. Wenn er passt, drücke «Die Ränder passen»: Die Schaltfläche erscheint, nachdem du alle vier Punkte verschoben hast (die Karte zeigt, wie viele noch fehlen). Während du an den Rändern arbeitest, hat das Video einen grünen Rahmen: Dort musst du handeln.
 
 ## 2. Anzahl der Spuren
 
@@ -26,6 +26,6 @@ Bei mehreren Spuren markiert eine weiße gestrichelte Linie jede Trennung. Ziehe
 - ziehe die Punkte an den Enden, um der Perspektive zu folgen;
 - ziehe den mittleren Punkt, um die ganze Linie zu verschieben.
 
-In diesem Teil kannst du die Ecken der Straße noch nachbessern. Drücke «Die Linien passen»: Das Programm geht selbst zur [Fahrzeuganalyse](Fahrzeuganalyse-DE). Bei nur einer Spur gibt es keine Linien zu setzen: Es geht direkt nach der Wahl der Spurenzahl weiter.
+In diesem Teil kannst du die Ecken der Straße noch nachbessern. Auch hier hat das Video einen grünen Rahmen. «Die Linien passen» erscheint, nachdem du mindestens eine Linie verschoben hast; drücke darauf: Das Programm geht selbst zur [Fahrzeuganalyse](Fahrzeuganalyse-DE). Bei nur einer Spur gibt es keine Linien zu setzen: Es geht direkt nach der Wahl der Spurenzahl weiter.
 
 «Neu beginnen» setzt den grünen Bereich auf die Ausgangsposition zurück und beginnt wieder mit den Rändern.

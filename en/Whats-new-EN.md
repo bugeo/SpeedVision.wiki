@@ -6,9 +6,17 @@ The latest improvements, newest first. Each one links to the page that explains 
 
 ## November 2026
 
-### Only vehicles with a well-tracked wheel
+### Three tabs in the results: correct, to correct, discarded
 
-The results show only the vehicles whose front wheel was tracked smoothly near lines A and B, where the speed is decided. The others are not shown and a notice says how many there are; a switch brings them back. In the «Vehicle analysis» step the counters (vehicles tracked, tracks discarded, still frames skipped) are now three boxes with an icon. See [How speed is calculated](How-speed-is-calculated-EN#the-vehicles-reference-point).
+The results have a third tab, «Discarded», with the vehicles tracked by the analysis that have no valid passage between lines A and B: before, they were not shown. They are handled like those to correct. No vehicle is deleted any more: «Delete» moves a vehicle from «To correct» to «Discarded», and the button of the correct passages is now called «To correct». See [Results and export](Results-and-export-EN).
+
+### Wheels found by a neural network
+
+The point where the front wheel touches the asphalt is now found by a small neural network, included in the program and run on your computer. It was trained on synthetic videos from the 3D road simulator and on real cars marked by hand. On a synthetic test video the network had not seen during training the average speed error went from 1.8% to 0.3%, and the wheel is found in almost every frame instead of about half. The previous method is still available: choose it in «Settings», «Measuring with the wheel», «How to find the wheels». See [How speed is calculated](How-speed-is-calculated-EN).
+
+### Correct and not valid passages
+
+In the results the passages are split into two tabs. «Correct passages» holds those whose front wheel was tracked smoothly near lines A and B, where the speed is decided: only these go into statistics, chart, export and PDFs. The others are in «Not valid»: you can fix them with «Edit», right in the list, and bring them back with «Move to valid passages». In the correct passages the «Not valid» button moves a passage to the not valid ones without deleting it. In the «Vehicle analysis» step the counters (vehicles tracked, tracks discarded, still frames skipped) are now three boxes with an icon. See [Results and export](Results-and-export-EN).
 
 ### Settings and supporting the project
 

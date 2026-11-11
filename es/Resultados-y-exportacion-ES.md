@@ -17,11 +17,15 @@ De arriba abajo encontrarás:
 
 Al seleccionar un paso aparecen sus botones:
 
-- «Ir a la entrada» e «Ir a la salida» muestran los fotogramas en que se cruzan las líneas;
-- «Editar» lo abre en la [medición manual](Medicion-manual-ES);
-- «Eliminar» lo quita.
+- «Entrada» y «Salida» muestran los fotogramas en que se cruzan las líneas (para un vehículo descartado sin paso, el primer y el último fotograma en que se sigue);
+- «Editar» corrige sus puntos directamente en la lista, con «Cancelar edición» y «Guardar edición»: al guardarlo, el vehículo sigue en su pestaña hasta que lo muevas;
+- los demás botones mueven el vehículo entre las pestañas (abajo). Ningún vehículo se borra.
 
-Si cambias la calibración, algunas mediciones pueden dejar de ser válidas (por ejemplo un vehículo que ya no cruza ambas líneas): se excluyen y aparece un aviso. Puedes restaurar la calibración o quitarlas todas con «Eliminar las mediciones no válidas».
+Los vehículos están divididos en tres pestañas:
+
+- **Correctos**: las mediciones fiables; solo estas entran en las estadísticas, el gráfico, la exportación CSV y los PDF. «Por corregir» mueve un paso a la pestaña siguiente.
+- **Por corregir**: las mediciones automáticas en las que la rueda delantera no se siguió bien cerca de las líneas A y B (consulta [Cómo se calcula la velocidad](Calculo-de-la-velocidad-ES#el-punto-de-referencia-del-vehículo)) y las que quitaste de los correctos. «Mover a pasos válidos» las devuelve a los correctos, «Eliminar» las mueve a los descartados.
+- **Descartados**: los vehículos seguidos por el análisis sin un paso válido entre las líneas (por ejemplo no cruzan ambas, o ya no las cruzan tras cambiar la calibración), y los eliminados de «Por corregir». En lugar de la velocidad aparece el motivo. Se corrigen con «Editar» y, si tienen un paso válido, se devuelven a los correctos con «Mover a pasos válidos».
 
 Si la calibración con un coche aún no está completa, las velocidades permanecen ocultas: la distancia entre las líneas es solo provisional.
 
