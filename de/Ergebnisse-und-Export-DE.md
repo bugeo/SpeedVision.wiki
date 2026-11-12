@@ -4,6 +4,8 @@
 
 ## Die Ergebnisseite
 
+Unten im Bereich gibt es vier Schaltflächen in einer Reihe: **Limit** (zeigt das aktuelle Limit, zum Beispiel «Limit: 50 km/h») und **Statistik** öffnen sich in einem Fenster; **Export** und **Video erstellen** fragen sofort, wo gespeichert werden soll. Die Schaltfläche **Filter** steht über der Liste der Durchfahrten, öffnet sich ebenfalls in einem Fenster und ist hervorgehoben, wenn der Filter aktiv ist.
+
 Von oben nach unten findest du:
 
 1. **Filter**, anfangs zugeklappt: Er öffnet sich mit einem Klick. Er filtert nach Geschwindigkeit («Geschwindigkeit über»), Fahrzeugtyp (Autos, Motorräder, Busse, Lkw, manuelle Messungen), Fahrtrichtung, Spur und Messpunkt («Vorderrad» oder «Ecke des Rahmens», nur bei automatischen Messungen). Wenn er etwas ausblendet, wird der Titel zu «Filter (aktiv)». Statistik, Diagramm und Export umfassen nur die angezeigten Durchfahrten.
@@ -31,7 +33,7 @@ Ist die Kalibrierung mit einem Auto noch nicht vollständig, bleiben die Geschwi
 
 ## Exportieren
 
-Drücke «CSV, PDF und Bilder exportieren…» und wähle einen Ordner. Ist ein Filter aktiv, wird die Schaltfläche zu «Die N gefilterten Durchfahrten exportieren…».
+Drücke **Export** und wähle einen Ordner. Ist ein Filter aktiv, werden nur die angezeigten Durchfahrten exportiert (der Tooltip der Schaltfläche sagt, wie viele).
 
 Es entsteht ein Ordner `<Videoname>_misure_<Datum und Uhrzeit>` mit:
 
@@ -46,6 +48,18 @@ Es entsteht ein Ordner `<Videoname>_misure_<Datum und Uhrzeit>` mit:
 | `info.txt` | Video, Kalibrierung, Methode, Filter und Hinweise |
 
 Datei- und Ordnernamen, CSV-Spaltenköpfe und PDF-Texte folgen der Sprache der Oberfläche. Das CSV verwendet Trennzeichen und Dezimalzeichen der Sprache: auf Deutsch `;` und das Komma, so öffnet es sich direkt in Excel.
+
+### Das Video der Durchfahrten
+
+**Video erstellen** öffnet zuerst ein Fenster für die Adresse der Straße und das Datum (vorgeschlagen wird das beim Import des Videos erkannte): Sie erscheinen unten im Video, links die Straße und rechts das Datum; lass sie leer, um sie nicht anzuzeigen. Dann speichert es ein MP4-Video (bis 1920×1080) mit den korrekten Durchfahrten nacheinander, in der echten Geschwindigkeit des Videos. Für jedes Fahrzeug:
+
+1. das Video beginnt 3 Sekunden, bevor das Fahrzeug die erste Linie berührt;
+2. wenn es sie berührt, klingelt eine Glocke, das Video hält an und die Stoppuhr erscheint bei null;
+3. das Video läuft weiter und die Stoppuhr läuft;
+4. wenn es die zweite Linie berührt, klingelt die Glocke erneut und das Video hält an: Die Stoppuhr bleibt auf der gemessenen Zeit stehen;
+5. nach 2 Sekunden ein Piepton, und die Geschwindigkeit erscheint für 3 Sekunden.
+
+Ein grüner Rahmen folgt dem gemessenen Fahrzeug. Oben stehen das SpeedVision-Logo, die Fahrzeugnummer und drei Felder: **Entfernung A–B** (immer, in Metern mit 2 Nachkommastellen), **Zeit** (ab der Einfahrt) und **Geschwindigkeit** (2 Sekunden nach der Ausfahrt). Hat das Originalvideo Ton, läuft der Originalton (das Geräusch der Fahrzeuge), während das Video läuft; in den Pausen ist es still. Im selben Fenster gibt es **Autos und Personen unkenntlich machen**, beim Öffnen eingeschaltet: Die Fahrzeuge sind verpixelt und das Video kann geteilt werden; schalte es nur für den internen Gebrauch aus. Es enthält dieselben Durchfahrten wie die CSV, Filter inbegriffen.
 
 ### Die PDF-Berichte
 

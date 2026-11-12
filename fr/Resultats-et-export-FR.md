@@ -4,6 +4,8 @@
 
 ## La page des résultats
 
+En bas du panneau, il y a quatre boutons sur une ligne : **Limite** (affiche la limite actuelle, par exemple « Limite : 50 km/h ») et **Statistiques** s'ouvrent dans une fenêtre ; **Exporter** et **Générer la vidéo** demandent tout de suite où enregistrer. Le bouton **Filtre** se trouve au-dessus de la liste des passages ; il s'ouvre lui aussi dans une fenêtre et est mis en évidence quand le filtre est actif.
+
 De haut en bas, vous trouvez :
 
 1. **Filtre**, replié au départ : il s'ouvre d'un clic. Il filtre par vitesse (« Vitesse supérieure à »), type de véhicule (voitures, motos, bus, camions, mesures manuelles), sens de circulation, voie et point de mesure (« Roue avant » ou « Coin du cadre », pour les mesures automatiques uniquement). Quand il masque quelque chose, le titre devient « Filtre (actif) ». Les statistiques, le graphique et l'export ne comprennent que les passages affichés.
@@ -31,7 +33,7 @@ Si l'étalonnage avec une voiture n'est pas encore terminé, les vitesses resten
 
 ## Exporter
 
-Cliquez sur « Exporter CSV, PDF et images… » et choisissez un dossier. Si un filtre est actif, le bouton devient « Exporter les N passages filtrés… ».
+Cliquez sur **Exporter** et choisissez un dossier. Si un filtre est actif, seuls les passages affichés sont exportés (l'info-bulle du bouton indique combien).
 
 Un dossier `<nom de la vidéo>_misure_<date et heure>` est créé avec :
 
@@ -46,6 +48,18 @@ Un dossier `<nom de la vidéo>_misure_<date et heure>` est créé avec :
 | `info.txt` | vidéo, étalonnage, méthode, filtre et avertissements |
 
 Les noms des fichiers et des dossiers, les en-têtes du CSV et les textes du PDF suivent la langue de l'interface. Le CSV utilise le séparateur et les décimales de la langue : en français `;` et la virgule, pour s'ouvrir directement dans Excel.
+
+### La vidéo des passages
+
+**Générer la vidéo** ouvre d'abord une fenêtre où saisir l'adresse de la rue et la date (celle détectée à l'import de la vidéo est proposée) : elles apparaissent en bas de la vidéo, la rue à gauche et la date à droite ; laissez-les vides pour ne pas les afficher. Puis elle enregistre une vidéo MP4 (jusqu'à 1920×1080) avec les passages corrects l'un après l'autre, à la vitesse réelle de la vidéo. Pour chaque véhicule :
+
+1. la vidéo commence 3 secondes avant que le véhicule touche la première ligne ;
+2. quand il la touche, une clochette sonne, la vidéo s'arrête et le chronomètre apparaît à zéro ;
+3. la vidéo repart et le chronomètre tourne ;
+4. quand il touche la seconde ligne, la clochette sonne de nouveau et la vidéo s'arrête : le chronomètre s'arrête sur le temps mesuré ;
+5. après 2 secondes, un bip retentit et la vitesse apparaît pendant 3 secondes.
+
+Un cadre vert suit le véhicule mesuré. En haut figurent le logo SpeedVision, le numéro du véhicule et trois cadres : **Distance A–B** (toujours, en mètres avec 2 décimales), **Temps** (dès l'entrée) et **Vitesse** (2 secondes après la sortie). Si la vidéo d'origine a du son, le son d'origine (le bruit des véhicules) accompagne la vidéo pendant qu'elle défile ; les arrêts sont silencieux. La même fenêtre propose **Flouter voitures et personnes**, activé à l'ouverture : les véhicules sont pixellisés et la vidéo peut être partagée ; désactivez-le seulement pour un usage interne. Elle contient les mêmes passages que le CSV, filtre compris.
 
 ### Les rapports PDF
 

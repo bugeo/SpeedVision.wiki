@@ -6,6 +6,22 @@ The latest improvements, newest first. Each one links to the page that explains 
 
 ## November 2026
 
+### Buttons at the top of the results
+
+Speed limit, statistics, export and video are now four buttons in one row at the bottom of the results; the filter is a button above the list. Filter, limit and statistics open in a window, so the list of passages stays in view; Export and Generate video ask straight away where to save. See [Results and export](Results-and-export-EN).
+
+### Vanishing point estimated from the lanes
+
+With at least 2 lanes, a red dot in calibration shows where the vanishing point of segments A and B could be, calculated from the road edges and the lane lines (assuming lanes of equal width). It is only an aid: you decide whether to aim the segments at it. If it falls outside the image, a red arrow on the edge shows which way it is.
+
+### Passages video
+
+In the results, «Create the passages video…» saves an MP4 video with the path of every correct vehicle: the video stops at the entry and the stopwatch appears, plays on, and stops at the exit with the measured time and the speed. It shows the SpeedVision logo and vehicles are always pixelated. If the original video has sound, you hear the vehicles while the video plays. See [Results and export](Results-and-export-EN).
+
+### Blinking dots in the Road step
+
+The dots you still have to move blink, so you can see at once what to drag; the ones already moved turn white with a green outline. In vehicle analysis, «Analyse all» and «From the current frame» are now one below the other. See [Road](Road-EN).
+
 ### Three tabs in the results: correct, to correct, discarded
 
 The results have a third tab, «Discarded», with the vehicles tracked by the analysis that have no valid passage between lines A and B: before, they were not shown. They are handled like those to correct. No vehicle is deleted any more: «Delete» moves a vehicle from «To correct» to «Discarded», and the button of the correct passages is now called «To correct». See [Results and export](Results-and-export-EN).

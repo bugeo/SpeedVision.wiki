@@ -6,6 +6,22 @@ Las mejoras más recientes, de la más nueva a la más antigua. Cada una enlaza 
 
 ## Noviembre de 2026
 
+### Botones en la parte superior de los resultados
+
+Límite de velocidad, estadísticas, exportación y vídeo son ahora cuatro botones en una fila al pie de los resultados; el filtro es un botón encima de la lista. Filtro, límite y estadísticas se abren en una ventana, así la lista de pasos sigue a la vista; Exportar y Generar vídeo preguntan enseguida dónde guardar. Consulta [Resultados y exportación](Resultados-y-exportacion-ES).
+
+### Punto de fuga estimado a partir de los carriles
+
+Con al menos 2 carriles, en la calibración un punto rojo muestra dónde podría estar el punto de fuga de los segmentos A y B, calculado a partir de los bordes de la calzada y las líneas entre carriles (suponiendo carriles de igual anchura). Es solo una ayuda: tú decides si orientar los segmentos hacia él. Si cae fuera de la imagen, una flecha roja en el borde indica hacia dónde está.
+
+### Vídeo de los pasos
+
+En los resultados, «Crear el vídeo de los pasos…» guarda un vídeo MP4 con el recorrido de cada vehículo correcto: el vídeo se detiene en la entrada y aparece el cronómetro, continúa y se detiene en la salida con el tiempo medido y la velocidad. Muestra el logotipo de SpeedVision y los vehículos siempre aparecen pixelados. Si el vídeo original tiene sonido, se oyen los vehículos mientras el vídeo avanza. Consulta [Resultados y exportación](Resultados-y-exportacion-ES).
+
+### Puntos que parpadean en el paso Carretera
+
+Los puntos que aún tienes que mover parpadean, así ves enseguida qué arrastrar; los que ya has movido se vuelven blancos con el borde verde. En el análisis de vehículos, los dos botones de inicio están ahora uno debajo del otro. Consulta [Carretera](Carretera-ES).
+
 ### Tres pestañas en los resultados: correctos, por corregir, descartados
 
 En los resultados hay una tercera pestaña, «Descartados», con los vehículos seguidos por el análisis sin un paso válido entre las líneas A y B: antes no se veían. Se tratan como los que hay que corregir. Ya no se borra ningún vehículo: «Eliminar» mueve un vehículo de «Por corregir» a «Descartados», y el botón de los pasos correctos ahora se llama «Por corregir». Consulta [Resultados y exportación](Resultados-y-exportacion-ES).

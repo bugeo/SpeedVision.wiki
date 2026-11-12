@@ -4,6 +4,8 @@
 
 ## The results page
 
+At the bottom of the panel there are four buttons in one row: **Limit** (it shows the current limit, for example «Limit: 50 km/h») and **Statistics** open in a window; **Export** and **Generate video** ask straight away where to save. The **Filter** button is above the list of passages; it also opens in a window and is highlighted when the filter is active.
+
 From top to bottom you find:
 
 1. **Filter**, collapsed at first: click to open it. It filters by speed («Speed above»), vehicle type (cars, motorbikes, buses, trucks, manual measurements), direction, lane and measuring point («Front wheel» or «Box corner», automatic measurements only). When it hides something the title becomes «Filter (active)». Statistics, chart and export include only the passages shown.
@@ -31,7 +33,7 @@ If the calibration with a car is not complete yet, the speeds stay hidden: the d
 
 ## Exporting
 
-Press «Export CSV, PDF and images…» and choose a folder. If a filter is active, the button becomes «Export the N filtered passages…».
+Press **Export** and choose a folder. If a filter is active, only the passages shown are exported (the button's tooltip says how many).
 
 A folder `<video name>_misure_<date and time>` is created with:
 
@@ -46,6 +48,18 @@ A folder `<video name>_misure_<date and time>` is created with:
 | `info.txt` | video, calibration, method, filter and warnings |
 
 File and folder names, CSV headers and PDF texts follow the interface language. The CSV uses the separator and decimal mark of the language: in English `,` and the point, so it opens directly in Excel.
+
+### The passages video
+
+**Generate video** first opens a window where you write the street address and the date (the one detected when the video was imported is suggested): they appear at the bottom of the video, the street on the left and the date on the right; leave them empty to hide them. Then it saves an MP4 video (up to 1920×1080) with the correct passages one after another, at the video's real speed. For each vehicle:
+
+1. the video starts 3 seconds before the vehicle touches the first line;
+2. when it touches it a bell rings, the video stops and the stopwatch appears at zero;
+3. the video plays on and the stopwatch runs;
+4. when it touches the second line the bell rings again and the video stops: the stopwatch stops on the measured time;
+5. after 2 seconds a beep sounds and the speed appears for 3 seconds.
+
+A green box follows the measured vehicle. At the top are the SpeedVision logo, the vehicle number and three boxes: **Distance A–B** (always, in metres with 2 decimals), **Time** (from the entry) and **Speed** (2 seconds after the exit). If the original video has sound, the original audio (the noise of the vehicles) plays while the video runs; the pauses are silent. The same window has **Blur cars and people**, on when it opens: vehicles are pixelated and the video can be shared; turn it off only for internal use. It contains the same passages as the CSV, filter included.
 
 ### The PDF reports
 

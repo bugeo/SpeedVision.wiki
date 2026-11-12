@@ -6,6 +6,22 @@ Le migliorie più recenti, dalla più nuova. Per ognuna c'è il link alla pagina
 
 ## Novembre 2026
 
+### Pulsanti in cima ai risultati
+
+Limite di velocità, statistiche, esportazione e video ora sono quattro pulsanti in fondo ai risultati, su una riga; il filtro è un pulsante sopra l'elenco. Filtro, limite e statistiche si aprono in una finestra, così l'elenco dei passaggi resta in vista; Esporta e Genera video chiedono subito dove salvare. Vedi [Risultati ed esportazione](Risultati-ed-esportazione).
+
+### Punto di fuga stimato dalle corsie
+
+Con almeno 2 corsie, nella calibrazione un pallino rosso mostra dove potrebbe essere il punto di fuga dei segmenti A e B, calcolato dai bordi della strada e dalle linee tra le corsie (supponendo le corsie larghe uguali). È solo un aiuto: decidi tu se orientare i segmenti verso di esso. Se cade fuori dall'immagine, una freccia rossa sul bordo indica da che parte si trova.
+
+### Video dei passaggi
+
+Nei risultati, «Crea il video dei passaggi…» salva un video MP4 con il tragitto di ogni veicolo corretto: il video si ferma all'ingresso e compare il cronometro, riparte, si ferma all'uscita con il tempo misurato e la velocità. C'è il logo SpeedVision e i veicoli sono sempre pixellati. Se il video originale ha l'audio, si sente il rumore dei veicoli mentre il video scorre. Vedi [Risultati ed esportazione](Risultati-ed-esportazione).
+
+### Pallini che lampeggiano nel passo Strada
+
+I pallini ancora da spostare lampeggiano, così si vede subito cosa trascinare; quelli già spostati diventano bianchi con il contorno verde. Nell'analisi dei veicoli, «Analizza tutto» e «Dal fotogramma corrente» sono uno sotto l'altro. Vedi [Strada](Strada).
+
 ### Tre linguette nei risultati: corretti, da correggere, scartati
 
 Nei risultati c'è una terza linguetta, «Scartati», con i veicoli seguiti dall'analisi che non hanno un passaggio valido tra le linee A e B: prima non si vedevano. Si correggono come quelli da correggere. Nessun veicolo viene più cancellato: «Elimina» sposta un veicolo da «Da correggere» a «Scartati», e il pulsante dei passaggi corretti ora si chiama «Da correggere». Vedi [Risultati ed esportazione](Risultati-ed-esportazione).

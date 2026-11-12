@@ -4,6 +4,8 @@
 
 ## La pagina dei risultati
 
+In fondo al pannello ci sono quattro pulsanti su una riga: **Limite** (mostra il limite attuale, per esempio «Limite: 50 km/h») e **Statistiche** si aprono in una finestra; **Esporta** e **Genera video** chiedono subito dove salvare. Il pulsante **Filtro** sta sopra l'elenco dei passaggi, si apre anch'esso in una finestra e diventa evidenziato quando il filtro è attivo.
+
 Dall'alto in basso trovi:
 
 1. **Filtro**, chiuso all'inizio: si apre con un clic. Filtra per velocità («Velocità superiore a»), tipo di veicolo (auto, moto, autobus, camion, misure manuali), verso di marcia, corsia e punto di misura («Ruota anteriore» o «Spigolo del riquadro», solo per le misure automatiche). Quando nasconde qualcosa il titolo diventa «Filtro (attivo)». Statistiche, grafico ed esportazione comprendono solo i passaggi mostrati.
@@ -31,7 +33,7 @@ Se la calibrazione con un'auto non è ancora completa, le velocità restano nasc
 
 ## Esportare
 
-Premi «Esporta CSV, PDF e immagini…» e scegli una cartella. Se è attivo un filtro, il pulsante diventa «Esporta i N passaggi filtrati…».
+Premi **Esporta** e scegli una cartella. Se è attivo un filtro, si esportano solo i passaggi mostrati (il suggerimento del pulsante dice quanti).
 
 Viene creata una cartella `<nome del video>_misure_<data e ora>` con:
 
@@ -46,6 +48,18 @@ Viene creata una cartella `<nome del video>_misure_<data e ora>` con:
 | `info.txt` | video, calibrazione, metodo, filtro e avvertenze |
 
 Nomi di file e cartelle, intestazioni del CSV e testi del PDF seguono la lingua dell'interfaccia. Il CSV usa separatore e decimali della lingua: in italiano `;` e la virgola, così si apre direttamente in Excel.
+
+### Il video dei passaggi
+
+**Genera video** apre prima una finestra in cui scrivere l'indirizzo della strada e la data (proposta quella rilevata all'importazione del video): compaiono in basso nel video, la via a sinistra e la data a destra; lasciali vuoti per non mostrarli. Poi salva un video MP4 (fino a 1920×1080) con i passaggi corretti, uno dopo l'altro, alla velocità reale del video. Per ogni veicolo:
+
+1. il video parte 3 secondi prima che il veicolo tocchi la prima linea;
+2. quando la tocca suona una campanella, il video si ferma e compare il cronometro a zero;
+3. il video riparte e il cronometro corre;
+4. quando tocca la seconda linea suona di nuovo la campanella e il video si ferma: il cronometro si ferma sul tempo misurato;
+5. dopo 2 secondi un bip, e compare la velocità per 3 secondi.
+
+Un riquadro verde segue il veicolo misurato. In alto ci sono il logo SpeedVision, il numero del veicolo e tre riquadri: **Distanza A–B** (sempre, in metri con 2 decimali), **Tempo** (dall'ingresso) e **Velocità** (2 secondi dopo l'uscita). Se il video originale ha l'audio, mentre il video scorre si sente il suono originale (il rumore dei veicoli); durante i fermi c'è silenzio. Nella stessa finestra c'è **Offusca auto e persone**, attivo all'apertura: i veicoli sono pixellati e il video si può condividere; toglilo solo per un uso interno. Contiene gli stessi passaggi del CSV, filtro compreso.
 
 ### I rapporti PDF
 

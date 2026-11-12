@@ -6,6 +6,22 @@ Die neuesten Verbesserungen, die neueste zuerst. Zu jeder gibt es einen Link auf
 
 ## November 2026
 
+### Schaltflächen oben in den Ergebnissen
+
+Tempolimit, Statistik, Export und Video sind jetzt vier Schaltflächen in einer Reihe unten in den Ergebnissen; der Filter ist eine Schaltfläche über der Liste. Filter, Limit und Statistik öffnen sich in einem Fenster, sodass die Liste der Durchfahrten sichtbar bleibt; Export und Video erstellen fragen sofort, wo gespeichert werden soll. Siehe [Ergebnisse und Export](Ergebnisse-und-Export-DE).
+
+### Aus den Fahrstreifen geschätzter Fluchtpunkt
+
+Bei mindestens 2 Fahrstreifen zeigt in der Kalibrierung ein roter Punkt, wo der Fluchtpunkt der Segmente A und B liegen könnte, berechnet aus den Fahrbahnrändern und den Linien zwischen den Fahrstreifen (bei gleich breiten Fahrstreifen). Er ist nur eine Hilfe: Du entscheidest, ob du die Segmente darauf ausrichtest. Liegt er außerhalb des Bildes, zeigt ein roter Pfeil am Rand, in welcher Richtung er liegt.
+
+### Video der Durchfahrten
+
+In den Ergebnissen speichert «Video der Durchfahrten erstellen…» ein MP4-Video mit der Fahrt jedes korrekten Fahrzeugs: Das Video hält bei der Einfahrt an und die Stoppuhr erscheint, läuft weiter und hält bei der Ausfahrt mit der gemessenen Zeit und der Geschwindigkeit an. Es zeigt das SpeedVision-Logo, und die Fahrzeuge sind immer verpixelt. Hat das Originalvideo Ton, hört man die Fahrzeuge, während das Video läuft. Siehe [Ergebnisse und Export](Ergebnisse-und-Export-DE).
+
+### Blinkende Punkte im Schritt Straße
+
+Die Punkte, die du noch verschieben musst, blinken, damit du sofort siehst, was zu ziehen ist; bereits verschobene werden weiß mit grünem Rand. In der Fahrzeuganalyse stehen die beiden Start-Schaltflächen jetzt untereinander. Siehe [Straße](Strasse-DE).
+
 ### Drei Reiter in den Ergebnissen: korrekt, zu korrigieren, verworfen
 
 In den Ergebnissen gibt es einen dritten Reiter, «Verworfen», mit den von der Analyse verfolgten Fahrzeugen ohne gültige Durchfahrt zwischen den Linien A und B: Bisher waren sie nicht zu sehen. Sie werden wie die zu korrigierenden behandelt. Kein Fahrzeug wird mehr gelöscht: «Löschen» verschiebt ein Fahrzeug von «Zu korrigieren» zu «Verworfen», und die Schaltfläche der korrekten Durchfahrten heißt jetzt «Zu korrigieren». Siehe [Ergebnisse und Export](Ergebnisse-und-Export-DE).

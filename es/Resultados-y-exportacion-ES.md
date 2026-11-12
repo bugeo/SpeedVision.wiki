@@ -4,6 +4,8 @@
 
 ## La página de resultados
 
+Abajo del panel hay cuatro botones en una fila: **Límite** (muestra el límite actual, por ejemplo «Límite: 50 km/h») y **Estadísticas** se abren en una ventana; **Exportar** y **Generar vídeo** preguntan enseguida dónde guardar. El botón **Filtro** está encima de la lista de pasos, también se abre en una ventana y se resalta cuando el filtro está activo.
+
 De arriba abajo encontrarás:
 
 1. **Filtro**, cerrado al principio: se abre con un clic. Filtra por velocidad («Velocidad superior a»), tipo de vehículo (coches, motos, autobuses, camiones, mediciones manuales), sentido de la marcha, carril y punto de medición («Rueda delantera» o «Esquina del recuadro», solo en las mediciones automáticas). Cuando oculta algo, el título pasa a ser «Filtro (activo)». Las estadísticas, el gráfico y la exportación incluyen solo los pasos mostrados.
@@ -31,7 +33,7 @@ Si la calibración con un coche aún no está completa, las velocidades permanec
 
 ## Exportar
 
-Pulsa «Exportar CSV, PDF e imágenes…» y elige una carpeta. Si hay un filtro activo, el botón pasa a ser «Exportar los N pasos filtrados…».
+Pulsa **Exportar** y elige una carpeta. Si hay un filtro activo, solo se exportan los pasos mostrados (la descripción del botón dice cuántos).
 
 Se crea una carpeta `<nombre del vídeo>_misure_<fecha y hora>` con:
 
@@ -46,6 +48,18 @@ Se crea una carpeta `<nombre del vídeo>_misure_<fecha y hora>` con:
 | `info.txt` | vídeo, calibración, método, filtro y advertencias |
 
 Los nombres de archivos y carpetas, los encabezados del CSV y los textos del PDF siguen el idioma de la interfaz. El CSV usa el separador y los decimales del idioma: en español `;` y la coma, así se abre directamente en Excel.
+
+### El vídeo de los pasos
+
+**Generar vídeo** abre primero una ventana para escribir la dirección de la calle y la fecha (se propone la detectada al importar el vídeo): aparecen en la parte inferior del vídeo, la calle a la izquierda y la fecha a la derecha; déjalas vacías para no mostrarlas. Después guarda un vídeo MP4 (hasta 1920×1080) con los pasos correctos uno tras otro, a la velocidad real del vídeo. Para cada vehículo:
+
+1. el vídeo empieza 3 segundos antes de que el vehículo toque la primera línea;
+2. cuando la toca suena una campanilla, el vídeo se detiene y aparece el cronómetro a cero;
+3. el vídeo continúa y el cronómetro corre;
+4. cuando toca la segunda línea vuelve a sonar la campanilla y el vídeo se detiene: el cronómetro se para en el tiempo medido;
+5. tras 2 segundos suena un pitido y aparece la velocidad durante 3 segundos.
+
+Un recuadro verde sigue al vehículo medido. Arriba están el logotipo de SpeedVision, el número del vehículo y tres recuadros: **Distancia A–B** (siempre, en metros con 2 decimales), **Tiempo** (desde la entrada) y **Velocidad** (2 segundos después de la salida). Si el vídeo original tiene sonido, mientras el vídeo avanza se oye el audio original (el ruido de los vehículos); en las pausas hay silencio. En la misma ventana está **Difuminar coches y personas**, activado al abrirla: los vehículos aparecen pixelados y el vídeo se puede compartir; desactívalo solo para uso interno. Contiene los mismos pasos que el CSV, filtro incluido.
 
 ### Los informes PDF
 

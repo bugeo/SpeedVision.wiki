@@ -6,6 +6,22 @@ Les améliorations les plus récentes, de la plus nouvelle à la plus ancienne. 
 
 ## Novembre 2026
 
+### Boutons en haut des résultats
+
+Limite de vitesse, statistiques, export et vidéo sont désormais quatre boutons sur une ligne en bas des résultats ; le filtre est un bouton au-dessus de la liste. Filtre, limite et statistiques s'ouvrent dans une fenêtre, la liste des passages reste ainsi visible ; Exporter et Générer la vidéo demandent tout de suite où enregistrer. Voir [Résultats et export](Resultats-et-export-FR).
+
+### Point de fuite estimé à partir des voies
+
+Avec au moins 2 voies, un point rouge indique dans l'étalonnage où pourrait se trouver le point de fuite des segments A et B, calculé à partir des bords de la chaussée et des lignes entre les voies (en supposant des voies de même largeur). Ce n'est qu'une aide : vous décidez d'y orienter ou non les segments. S'il tombe hors de l'image, une flèche rouge sur le bord indique de quel côté il se trouve.
+
+### Vidéo des passages
+
+Dans les résultats, « Créer la vidéo des passages… » enregistre une vidéo MP4 avec le trajet de chaque véhicule correct : la vidéo s'arrête à l'entrée et le chronomètre apparaît, repart, puis s'arrête à la sortie avec le temps mesuré et la vitesse. Elle affiche le logo SpeedVision et les véhicules sont toujours pixellisés. Si la vidéo d'origine a du son, on entend les véhicules pendant que la vidéo défile. Voir [Résultats et export](Resultats-et-export-FR).
+
+### Points qui clignotent à l'étape Route
+
+Les points qu'il reste à déplacer clignotent, pour voir tout de suite quoi faire glisser ; ceux déjà déplacés deviennent blancs avec un contour vert. Dans l'analyse des véhicules, les deux boutons de démarrage sont maintenant l'un sous l'autre. Voir [Route](Route-FR).
+
 ### Trois onglets dans les résultats : corrects, à corriger, écartés
 
 Les résultats ont un troisième onglet, « Écartés », avec les véhicules suivis par l'analyse sans passage valide entre les lignes A et B : avant, ils n'étaient pas visibles. Ils se gèrent comme ceux à corriger. Plus aucun véhicule n'est supprimé : « Supprimer » déplace un véhicule de « À corriger » vers « Écartés », et le bouton des passages corrects s'appelle maintenant « À corriger ». Voir [Résultats et export](Resultats-et-export-FR).
